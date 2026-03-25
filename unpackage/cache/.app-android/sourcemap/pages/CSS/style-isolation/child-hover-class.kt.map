@@ -1,0 +1,1 @@
+{"version":3,"sources":["pages/CSS/style-isolation/child-hover-class.uvue"],"sourcesContent":["<template>\r\n  <view>\r\n    <slot></slot>\r\n  </view>\r\n</template>\r\n\r\n<script setup lang=\"uts\">\r\n</script>\r\n"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;eACE,IAEO,MAAA,CAAA,CAAA,IAAA,CAAA,CAAA;YADL,WAAa,KAAA,QAAA,CAAA,CAAA"}

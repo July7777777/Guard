@@ -1,0 +1,1876 @@
+{
+  "version": "1",
+  "env": {
+    "compiler_version": "5.05"
+  },
+  "files": {
+    "pages/API/dialog-page/dialog-3.kt": {
+      "md5": "401abd91c08190ce562075f25905881d74e0aae8",
+      "class": "GenPagesAPIDialogPageDialog3"
+    },
+    "pages/CSS/layout/min-width.kt": {
+      "class": "GenPagesCSSLayoutMinWidth",
+      "md5": "12594354fd65bae4d36ab0758551743bca9fb5d6"
+    },
+    "components/page-intro/page-intro.kt": {
+      "md5": "4d3f96e5bea9f5977b609c5f710d7fb2910b93c3",
+      "class": "GenComponentsPageIntroPageIntro"
+    },
+    "pages/API/element-request-fullscreen/element-request-fullscreen.kt": {
+      "class": "GenPagesAPIElementRequestFullscreenElementRequestFullscreen",
+      "md5": "dc7cc8d862fc5bcf6afcc294b6766fb8af4e0a24"
+    },
+    "components/enum-data/enum-data.kt": {
+      "md5": "64b8b9213d1804d81ba9e19d41e023db86cf8ea7",
+      "class": "GenComponentsEnumDataEnumData"
+    },
+    "pages/API/uni-push/uni-push.kt": {
+      "md5": "3cd384d27a3b8e4b70f3abf4670ada144937d2ad",
+      "class": "GenPagesAPIUniPushUniPush"
+    },
+    "pages/API/network-status-change/network-status-change.kt": {
+      "class": "GenPagesAPINetworkStatusChangeNetworkStatusChange",
+      "md5": "fb024392d70761f252d8c5e9e951cc451afca437"
+    },
+    "pages/CSS/padding/padding.kt": {
+      "md5": "739e8bb9bd2aeb989a156e7e34575593e81eb563",
+      "class": "GenPagesCSSPaddingPadding"
+    },
+    "pages/API/websocket/websocket.kt": {
+      "class": "GenPagesAPIWebsocketWebsocket",
+      "md5": "bcebf3222350938bf04594acf29375227681aab8"
+    },
+    "pages/API/choose-media/choose-media.kt": {
+      "class": "GenPagesAPIChooseMediaChooseMedia",
+      "md5": "553c3e94df90867744dbc67f25028501fb431d6b"
+    },
+    "pages/template/test-uts-button/test-uts-button.kt": {
+      "md5": "b63508f64b2a9664e2eec461c1393b322a58d93f",
+      "class": "GenPagesTemplateTestUtsButtonTestUtsButton"
+    },
+    "pages/component/list-view/issue-16126.kt": {
+      "md5": "17ca751fe963428f433659415b045142caef2469",
+      "class": "GenPagesComponentListViewIssue16126"
+    },
+    "pages/API/dialog-page/dialog-input.kt": {
+      "md5": "4eedad491f9a6de86825b600236cee7f8362bde5",
+      "class": "GenPagesAPIDialogPageDialogInput"
+    },
+    "pages/template/list-news/detail/detail.kt": {
+      "md5": "de6c03d4645a69c5168519f64e97dce264d3613e",
+      "class": "GenPagesTemplateListNewsDetailDetail"
+    },
+    "pages/API/toast/toast.kt": {
+      "class": "GenPagesAPIToastToast",
+      "md5": "02b673271809867f14c35655ef713ea15d524608"
+    },
+    "pages/component/web-view/web-view.kt": {
+      "md5": "44f7c88b5500dec7035cbd245f59664e335b6131",
+      "class": "GenPagesComponentWebViewWebView"
+    },
+    "pages/component/scroll-view/issue-18587.kt": {
+      "class": "GenPagesComponentScrollViewIssue18587",
+      "md5": "930bf96f4ac552a5fc67bb6093be4c32ffa301ec"
+    },
+    "pages/component/list-view/issue-13858-item.kt": {
+      "class": "GenPagesComponentListViewIssue13858Item",
+      "md5": "7f4044c023adb7ba4e5c00a27ce8865dff382295"
+    },
+    "pages/API/open-location/open-location.kt": {
+      "md5": "eed9c241997a5449cba4721c3f08a71cfe962cf8",
+      "class": "GenPagesAPIOpenLocationOpenLocation"
+    },
+    "pages/API/get-accessibility-info/get-accessibility-info.kt": {
+      "md5": "88a35d36ddda84d7f8fbac9b3325bf0183c56b32",
+      "class": "GenPagesAPIGetAccessibilityInfoGetAccessibilityInfo"
+    },
+    "pages/component/camera/camera-scan-code.kt": {
+      "class": "GenPagesComponentCameraCameraScanCode",
+      "md5": "dd309bcb9aea132b2c0db9c2cee9c1296595572a"
+    },
+    "pages/API/get-file-system-manager/testStatic.kt": {
+      "md5": "6a66344e2073f8c1903865591c84e9f3e8d7874b",
+      "class": "GenPagesAPIGetFileSystemManagerTestStatic"
+    },
+    "pages/API/unicloud/unicloud/sse-channel.kt": {
+      "class": "GenPagesAPIUnicloudUnicloudSseChannel",
+      "md5": "acbae17f141e5fe08e93bb21f3bb9080a2e648a7"
+    },
+    "pages/template/swiper-vertical-video/swiper-vertical-video.kt": {
+      "class": "GenPagesTemplateSwiperVerticalVideoSwiperVerticalVideo",
+      "md5": "903a23dd96a173e560f4dc56542923362c6d4aad"
+    },
+    "uni_modules/uni-pay-x/components/uni-pay-popup/uni-pay-popup.kt": {
+      "md5": "5c4154eb390bd86d0f9cda308fc3e1bc651e0ada",
+      "class": "GenUniModulesUniPayXComponentsUniPayPopupUniPayPopup"
+    },
+    "pages/CSS/style-isolation/child-external-style.kt": {
+      "md5": "45910c8024e3eb597522fa894208648c73d41368",
+      "class": "GenPagesCSSStyleIsolationChildExternalStyle"
+    },
+    "pages/API/dialog-page/dialog-5.kt": {
+      "class": "GenPagesAPIDialogPageDialog5",
+      "md5": "9327df07a0ef7ae5fb54550b41880d8c5d77c3e9"
+    },
+    "pages/API/request/requestTask.kt": {
+      "class": "GenPagesAPIRequestRequestTask",
+      "md5": "f052a1d90421569f7a4df7543e2ee41b202f9b89"
+    },
+    "pages/CSS/text/font-size.kt": {
+      "md5": "2a00fa0abc0121d4b68cab453fc5a948e36092b4",
+      "class": "GenPagesCSSTextFontSize"
+    },
+    "pages/CSS/layout/visibility.kt": {
+      "class": "GenPagesCSSLayoutVisibility",
+      "md5": "31a6f436439380ce38e89300cfc055d7da399c76"
+    },
+    "pages/component/textarea/textarea.kt": {
+      "class": "GenPagesComponentTextareaTextarea",
+      "md5": "758bcda45e94187c0ce779e4c6c23642ece14671"
+    },
+    "pages/template/pull-zoom-image/pull-zoom-image.kt": {
+      "class": "GenPagesTemplatePullZoomImagePullZoomImage",
+      "md5": "df1e400b656823a0e19d51cfd08d467936383ff2"
+    },
+    "pages/API/modal/modal.kt": {
+      "class": "GenPagesAPIModalModal",
+      "md5": "825fc999b83be33d808f5c329cc6b50d3f7d08f7"
+    },
+    "pages/tabBar/component.kt": {
+      "class": "GenPagesTabBarComponent",
+      "md5": "b0709a5fb5e2df83e8086f26376ab673df9add98"
+    },
+    "pages/component/scroll-view/scroll-view.kt": {
+      "class": "GenPagesComponentScrollViewScrollView",
+      "md5": "31b2695ca47b6adb4088aaf0825ad4f5f15bb913"
+    },
+    "pages/CSS/flex/align-content.kt": {
+      "md5": "1396dac825e0d84ddb4a255503b006328d9ab009",
+      "class": "GenPagesCSSFlexAlignContent"
+    },
+    "pages/API/get-location/get-location.kt": {
+      "md5": "d2a0917d51fb363395c72ebf2478f978ff31b8f4",
+      "class": "GenPagesAPIGetLocationGetLocation"
+    },
+    "pages/CSS/background/background-image.kt": {
+      "class": "GenPagesCSSBackgroundBackgroundImage",
+      "md5": "95d44785a72d7c92fa5a0c1d49b96b688c304994"
+    },
+    "pages/template/button-100/button-100.kt": {
+      "md5": "09cc0acc273d890bf0162fe831d9b0d46c8a969d",
+      "class": "GenPagesTemplateButton100Button100"
+    },
+    "pages/CSS/overflow/overflow.kt": {
+      "md5": "5350b319f37f1aacdd710abe89702a54d9ff4ce1",
+      "class": "GenPagesCSSOverflowOverflow"
+    },
+    "pages/CSS/padding/padding-top.kt": {
+      "md5": "7aba17ec16054e488b73e533858709bbba2b8d46",
+      "class": "GenPagesCSSPaddingPaddingTop"
+    },
+    "pages/CSS/border/border-update.kt": {
+      "class": "GenPagesCSSBorderBorderUpdate",
+      "md5": "d6e9b81cfdecf2aa831cc460b6f66208e2183d53"
+    },
+    "pages/API/set-inner-audio-option/set-inner-audio-option.kt": {
+      "class": "GenPagesAPISetInnerAudioOptionSetInnerAudioOption",
+      "md5": "952029b56dd20bb0c1cb8d7f5c9dbba60bb67b3d"
+    },
+    "pages/CSS/border/border-width.kt": {
+      "md5": "b72b4070ec6558fcead012d5da9491b106ec291e",
+      "class": "GenPagesCSSBorderBorderWidth"
+    },
+    "pages/CSS/text/color.kt": {
+      "class": "GenPagesCSSTextColor",
+      "md5": "5d9530b68432c178bd8e2379b5f6aa9edd2b3e66"
+    },
+    "pages/API/get-file-system-manager/get-file-system-manager.kt": {
+      "md5": "70b385327f7023c0b8efd43b9cb2ebfa9e7f9e96",
+      "class": "GenPagesAPIGetFileSystemManagerGetFileSystemManager"
+    },
+    "pages/template/calendar/calendar.kt": {
+      "md5": "5d52f941834dbb3f98b8ac0c5a937dbef3987446",
+      "class": "GenPagesTemplateCalendarCalendar"
+    },
+    "pages/component/scroll-view/scroll-view-custom-refresher-props.kt": {
+      "class": "GenPagesComponentScrollViewScrollViewCustomRefresherProps",
+      "md5": "a7053f2075b9dc6d9875ce58571a760adefb54cd"
+    },
+    "pages/tabBar/CSS.kt": {
+      "md5": "827f09a428b0b2e85ba8e9b64d653551e8008ff7",
+      "class": "GenPagesTabBarCSS"
+    },
+    "pages/CSS/padding/padding-left.kt": {
+      "class": "GenPagesCSSPaddingPaddingLeft",
+      "md5": "9747357d1e69b8472617b307c2ff0cb08e608ed3"
+    },
+    "pages/template/scroll-sticky/scroll-sticky.kt": {
+      "md5": "6d84b56cb111261dd6cb32625ae7fe736bbc490a",
+      "class": "GenPagesTemplateScrollStickyScrollSticky"
+    },
+    "pages/template/long-list/long-list.kt": {
+      "class": "GenPagesTemplateLongListLongList",
+      "md5": "4a91e7be09c04a6337d66dee355241d626c1462d"
+    },
+    "pages/template/issue-14765/Comp1.kt": {
+      "class": "GenPagesTemplateIssue14765Comp1",
+      "md5": "1ca56971dee232969198b7e6828e826b0f31adb3"
+    },
+    "pages/component/image/image-path.kt": {
+      "class": "GenPagesComponentImageImagePath",
+      "md5": "0c6665e6a5c5f25f135bb5abc91b8854542120b5"
+    },
+    "pages/template/about/about.kt": {
+      "md5": "995e4227dd9602bc4d27f2b7defb3ac9ffa7bdc9",
+      "class": "GenPagesTemplateAboutAbout"
+    },
+    "pages/component/unicloud-db/unicloud-db/mixin-datacom/datacom.kt": {
+      "class": "GenPagesComponentUnicloudDbUnicloudDbMixinDatacomDatacom",
+      "md5": "23f05f630650424fdfc0c91e9a0e8a9e88b2f278"
+    },
+    "pages/API/env/env.kt": {
+      "class": "GenPagesAPIEnvEnv",
+      "md5": "bfde6c9e27744759a91d780ebd8c6d89e1f9bb91"
+    },
+    "pages/CSS/style-isolation/child-external-classes.kt": {
+      "md5": "20e24dd6dbd3bc4c9937bcbf23ee7734e64a2b13",
+      "class": "GenPagesCSSStyleIsolationChildExternalClasses"
+    },
+    "pages/API/request-merchant-transfer/request-merchant-transfer.kt": {
+      "md5": "ea3638063b19f1a7c527f6879c8b369dd17d6128",
+      "class": "GenPagesAPIRequestMerchantTransferRequestMerchantTransfer"
+    },
+    "uni_modules/uni-recycle-view/components/uni-recycle-item/uni-recycle-item.kt": {
+      "class": "GenUniModulesUniRecycleViewComponentsUniRecycleItemUniRecycleItem",
+      "md5": "f426bc86249c3d36cbfd72b3a00509d22ca97847"
+    },
+    "pages/component/list-view/list-view-refresh.kt": {
+      "class": "GenPagesComponentListViewListViewRefresh",
+      "md5": "c4cc6b04f6cb25446aabfe5413c75c8ce5e6ef03"
+    },
+    "pages/API/event-bus/event-bus.kt": {
+      "class": "GenPagesAPIEventBusEventBus",
+      "md5": "dea48f0cca1eb674f39c8193af64ecdfa5fbbbde"
+    },
+    "pages/component/text/text.kt": {
+      "md5": "4c01e54a8fb1f0e01ac4c211f3670ce1538e8367",
+      "class": "GenPagesComponentTextText"
+    },
+    "pages/API/websocket/socketTask.kt": {
+      "md5": "2b3c59b6b936a09355a098b310bb64d8de0b2eb3",
+      "class": "GenPagesAPIWebsocketSocketTask"
+    },
+    "pages/CSS/padding/padding-right.kt": {
+      "md5": "f3677cfa7fe9d2b16bb5bfcb56b6c69164f42714",
+      "class": "GenPagesCSSPaddingPaddingRight"
+    },
+    "pages/CSS/function/rgb.kt": {
+      "class": "GenPagesCSSFunctionRgb",
+      "md5": "9af495973cdc512ef2a95f11dd458ec1db8848a4"
+    },
+    "pages/component/swiper/swiper-list-view.kt": {
+      "class": "GenPagesComponentSwiperSwiperListView",
+      "md5": "948c00bbd187c7b2d9279c01862a29176abd4802"
+    },
+    "pages/API/choose-file/choose-file.kt": {
+      "md5": "010938655b01a2d7a074835f3abca6f78eeb5ced",
+      "class": "GenPagesAPIChooseFileChooseFile"
+    },
+    "pages/component/page-container/page-container.kt": {
+      "md5": "3284fb2b068f9bc3a68898bf8002f03348305305",
+      "class": "GenPagesComponentPageContainerPageContainer"
+    },
+    "pages/template/issue-14765/Comp2.kt": {
+      "md5": "d7376ac07936f9e35e25721e62b79fd116e4102e",
+      "class": "GenPagesTemplateIssue14765Comp2"
+    },
+    "components/uni-collapse-item/uni-collapse-item.kt": {
+      "class": "GenComponentsUniCollapseItemUniCollapseItem",
+      "md5": "56ee27471fa56a25dc298d91c09732c65e17d451"
+    },
+    "pages/API/theme-change/theme-change.kt": {
+      "class": "GenPagesAPIThemeChangeThemeChange",
+      "md5": "734df810f4d7e10f614552b2c2ab57fcf308ca9b"
+    },
+    "pages/CSS/transition/transition-duration.kt": {
+      "class": "GenPagesCSSTransitionTransitionDuration",
+      "md5": "31a7933e48a7fcf2ac79e754d3ed9406a4a1a41f"
+    },
+    "pages/component/list-view/issue-15878.kt": {
+      "class": "GenPagesComponentListViewIssue15878",
+      "md5": "0a83a8c4c7b016ec14df497b716c4601b3254852"
+    },
+    "pages/CSS/layout/child-width.kt": {
+      "class": "GenPagesCSSLayoutChildWidth",
+      "md5": "dacad11d84532f0816c4983a3229af6ea317ec08"
+    },
+    "pages/component/rich-text/rich-text.kt": {
+      "class": "GenPagesComponentRichTextRichText",
+      "md5": "63d344ce15b03034c5c169bdc11c4a7dada9ef11"
+    },
+    "pages/component/waterflow/waterflow-fit-height.kt": {
+      "class": "GenPagesComponentWaterflowWaterflowFitHeight",
+      "md5": "59d97fef92e4395b2e9f70591349328e18fa2f00"
+    },
+    "pages/API/navigator/new-page/onLoad-call-api.kt": {
+      "class": "GenPagesAPINavigatorNewPageOnLoadCallApi",
+      "md5": "624c8ad0e34e8945370749a360221261f0d8ed23"
+    },
+    "pages/template/issue-25934/issue-25934.kt": {
+      "md5": "ee938ffe534d5a7a338cde7ea500fc7d40335f20",
+      "class": "GenPagesTemplateIssue25934Issue25934"
+    },
+    "pages/component/global-properties/global-properties.kt": {
+      "class": "GenPagesComponentGlobalPropertiesGlobalProperties",
+      "md5": "51f50afe4e21b5cc7f645c041a29a8e5513bdcd0"
+    },
+    "pages/API/download-file/download-file.kt": {
+      "class": "GenPagesAPIDownloadFileDownloadFile",
+      "md5": "613557d851099038597264fc974a1b89a7255abe"
+    },
+    "pages/CSS/border/border-top.kt": {
+      "md5": "0d45da89a0481f1e4f6bacdb07f6107c24f2f90b",
+      "class": "GenPagesCSSBorderBorderTop"
+    },
+    "pages/component/text/text-props.kt": {
+      "class": "GenPagesComponentTextTextProps",
+      "md5": "57ca845ceb150d826de3f2fa6985e489739a47e8"
+    },
+    "pages/CSS/style-isolation/comp-app-and-page.kt": {
+      "class": "GenPagesCSSStyleIsolationCompAppAndPage",
+      "md5": "4392c88e76171191fd8631ecd432c9ef975de35c"
+    },
+    "pages/API/unicloud/unicloud/cloud-function.kt": {
+      "md5": "d7df6534c635b41bc34a84f2c9e50e84a1be1696",
+      "class": "GenPagesAPIUnicloudUnicloudCloudFunction"
+    },
+    "pages/CSS/display/flex_issue_26331.kt": {
+      "md5": "daaa0926160a21943dba434b7a1dd4de5ccc097a",
+      "class": "GenPagesCSSDisplayFlexIssue26331"
+    },
+    "pages/CSS/box-shadow/box-shadow.kt": {
+      "md5": "8afa96fc2329edadef41e473668e9498d0cd1ca0",
+      "class": "GenPagesCSSBoxShadowBoxShadow"
+    },
+    "pages/component/unicloud-db/unicloud-db/contacts/add.kt": {
+      "md5": "871cf427452098e01039d345eca8befc06bf0af8",
+      "class": "GenPagesComponentUnicloudDbUnicloudDbContactsAdd"
+    },
+    "pages/component/button/button.kt": {
+      "class": "GenPagesComponentButtonButton",
+      "md5": "8a4a907119bc3cb939997faa3ac705022d14bcb2"
+    },
+    "pages/CSS/text/text-align.kt": {
+      "class": "GenPagesCSSTextTextAlign",
+      "md5": "40477cc944678e225ad5c1c7f5da70242656a18a"
+    },
+    "pages/CSS/text/white-space.kt": {
+      "class": "GenPagesCSSTextWhiteSpace",
+      "md5": "5c5a9806ed1f9cbe7291a30dc5221979ae655fe5"
+    },
+    "components/api-set-tabbar/api-set-tabbar.kt": {
+      "md5": "e5be0c20ea95aa35311c8f13655a7bc6fc5e8e27",
+      "class": "GenComponentsApiSetTabbarApiSetTabbar"
+    },
+    "pages/CSS/layout/max-width.kt": {
+      "class": "GenPagesCSSLayoutMaxWidth",
+      "md5": "45b0dafad306f95e989f34ce46c99737e5a4fc46"
+    },
+    "pages/API/keyboard/keyboard.kt": {
+      "md5": "87ff0a3bd9b792012439a3e78c17008fc1f1450a",
+      "class": "GenPagesAPIKeyboardKeyboard"
+    },
+    "pages/component/cover-view/cover-view.kt": {
+      "md5": "674e74cbced46b60e168c46d25c8f69ed6d5547e",
+      "class": "GenPagesComponentCoverViewCoverView"
+    },
+    "pages/API/save-image-to-photos-album/save-image-to-photos-album.kt": {
+      "class": "GenPagesAPISaveImageToPhotosAlbumSaveImageToPhotosAlbum",
+      "md5": "3e9bbf736e578307ba0e607dc33a33300c33db2b"
+    },
+    "pages/API/get-current-pages/component-check-page.kt": {
+      "class": "GenPagesAPIGetCurrentPagesComponentCheckPage",
+      "md5": "76300cf5477b6d19771bfc60e8c05ea70614787a"
+    },
+    "pages/CSS/border/issues-23230.kt": {
+      "class": "GenPagesCSSBorderIssues23230",
+      "md5": "df48365f088a0a9724038da5fae6bfc8877a7daa"
+    },
+    "pages/API/dialog-page/next-page.kt": {
+      "class": "GenPagesAPIDialogPageNextPage",
+      "md5": "b6ea23de75a4065e0b15c5a6f92ae1fa5f4da835"
+    },
+    "pages/component/text/text-layout.kt": {
+      "md5": "752147f6159d2810e4f1e86999ab7d0dfafefd3b",
+      "class": "GenPagesComponentTextTextLayout"
+    },
+    "pages/template/ai-chat/rich-text-msg.kt": {
+      "md5": "99262bb8b46f5cd8ecd62dd8dc5b414ebccf261e",
+      "class": "GenPagesTemplateAiChatRichTextMsg"
+    },
+    "pages/CSS/style-isolation/child-hover-class.kt": {
+      "md5": "6148c2275f27e5e6896187f1fb3463741746ecdf",
+      "class": "GenPagesCSSStyleIsolationChildHoverClass"
+    },
+    "pages/CSS/text/text-overflow.kt": {
+      "class": "GenPagesCSSTextTextOverflow",
+      "md5": "2ffce53601e928d9b0fd6551f2a0fd35e4983515"
+    },
+    "pages/component/rich-text/rich-text-tags.kt": {
+      "class": "GenPagesComponentRichTextRichTextTags",
+      "md5": "3263b9ceb8bfb4edfe29f8e90c7da88e869f78a1"
+    },
+    "pages/API/get-uni-verify-manager/get-uni-verify-manager.kt": {
+      "class": "GenPagesAPIGetUniVerifyManagerGetUniVerifyManager",
+      "md5": "6278d519434f2b4a812acf695e913546418a1c6a"
+    },
+    "pages/API/get-app-base-info/get-app-base-info.kt": {
+      "class": "GenPagesAPIGetAppBaseInfoGetAppBaseInfo",
+      "md5": "e050a8b8e48489f72f3b8adcf77b18ea7172f2db"
+    },
+    "pages/CSS/flex/align-self.kt": {
+      "md5": "a6137b3e09a5ba619365cd019eb4ff449db34dad",
+      "class": "GenPagesCSSFlexAlignSelf"
+    },
+    "components/page-head/page-head.kt": {
+      "class": "GenComponentsPageHeadPageHead",
+      "md5": "4ec5a187206d2e785d40a6ba11808c6e83b5b749"
+    },
+    "pages/component/canvas/canvas-child.kt": {
+      "class": "GenPagesComponentCanvasCanvasChild",
+      "md5": "ef09211800e0690f3e30b47ea99cfdee60c9b4b4"
+    },
+    "pages/component/image/child.kt": {
+      "class": "GenPagesComponentImageChild",
+      "md5": "fb1399e774aa0ea740bbe0ab96f3bdc294d5c42d"
+    },
+    "pages/API/dialog-page/dialog-textarea.kt": {
+      "class": "GenPagesAPIDialogPageDialogTextarea",
+      "md5": "5a457be062d21a264f5fee7336d7e44c3a6646c9"
+    },
+    "node-modules/@dcloudio/uni-components/lib-x/unicloud-db/unicloud-db.kt": {
+      "class": "GenNodeModulesDcloudioUniComponentsLibXUnicloudDbUnicloudDb",
+      "md5": "ab69a8e7469272f464ae8b74035552530702b051"
+    },
+    "pages/CSS/layout/min-height.kt": {
+      "class": "GenPagesCSSLayoutMinHeight",
+      "md5": "501f3b4b00b99f58cc439c3833f51bf77186c2e0"
+    },
+    "components/fps/fps.kt": {
+      "md5": "1fa78a4fb9a1dac93f15ed14925773fa723dce20",
+      "class": "GenComponentsFpsFps"
+    },
+    "uniCloud/cloudfunctions/GenCloudObjUniPushCo.kt": {
+      "class": "GenCloudObjUniPushCo",
+      "md5": "fe65ef9b1d0812b1f3f0f1bc39cb9b1706494859"
+    },
+    "pages/CSS/flex/flex-flow.kt": {
+      "md5": "7bb11692535693f431861c79c55bcba6833b1432",
+      "class": "GenPagesCSSFlexFlexFlow"
+    },
+    "pages/CSS/overflow/issue-21223.kt": {
+      "md5": "a7cf54cecb8efa742daa60abe5e3a065170642de",
+      "class": "GenPagesCSSOverflowIssue21223"
+    },
+    "pages/template/label-100/label-100.kt": {
+      "md5": "950ca39a9aed9a2caa5bd6c5d389c28459de4302",
+      "class": "GenPagesTemplateLabel100Label100"
+    },
+    "pages/template/issue-27180/issue-27180.kt": {
+      "md5": "161fd3da898173cfa645895d6f007e446993d3a8",
+      "class": "GenPagesTemplateIssue27180Issue27180"
+    },
+    "pages/API/scan-code/scan-code.kt": {
+      "md5": "6903f7d6387ffd9cd8a2567bde81af20e6aeb779",
+      "class": "GenPagesAPIScanCodeScanCode"
+    },
+    "pages/component/ad/list-view-ad.kt": {
+      "class": "GenPagesComponentAdListViewAd",
+      "md5": "8e2cce4e544384e3775ad48fffa14b4bbda16b6e"
+    },
+    "pages/API/save-video-to-photos-album/save-video-to-photos-album.kt": {
+      "class": "GenPagesAPISaveVideoToPhotosAlbumSaveVideoToPhotosAlbum",
+      "md5": "48f79d388cbe17b5efed694816ec4b3a3821647a"
+    },
+    "pages/API/interceptor/page2.kt": {
+      "md5": "296095639212c9e3d11c5c15eb830d3b6f2940f8",
+      "class": "GenPagesAPIInterceptorPage2"
+    },
+    "pages/component/web-view/web-view-scroll.kt": {
+      "md5": "00bdf16b6c63d2b969933defa491a44584c098ee",
+      "class": "GenPagesComponentWebViewWebViewScroll"
+    },
+    "uni_modules/uni-pay-x/components/uni-pay/uni-pay.kt": {
+      "md5": "00f88cc4248dc00fcf981bb03c1fe71740defb01",
+      "class": "GenUniModulesUniPayXComponentsUniPayUniPay"
+    },
+    "pages/template/long-waterflow-nested/long-waterflow-nested.kt": {
+      "class": "GenPagesTemplateLongWaterflowNestedLongWaterflowNested",
+      "md5": "a00cbf44ba32381858c366774482f2acff3230f5"
+    },
+    "uni_modules/uni-pay-x/pages/ad-interactive-webview/ad-interactive-webview.kt": {
+      "md5": "c68d86b69dfc22b544062c9a637fe272e693a588",
+      "class": "GenUniModulesUniPayXPagesAdInteractiveWebviewAdInteractiveWebview"
+    },
+    "pages/component/video/video-format.kt": {
+      "md5": "4d9ad026d2fc88a266831c4d03a5c705357c84ab",
+      "class": "GenPagesComponentVideoVideoFormat"
+    },
+    "pages/API/provider/provider.kt": {
+      "md5": "8aea9e4bf0debdc757d2d3b5f20b79445120734a",
+      "class": "GenPagesAPIProviderProvider"
+    },
+    "pages/template/custom-long-list/detail.kt": {
+      "md5": "b391aabf0a2a25616fe97d260916170993651db0",
+      "class": "GenPagesTemplateCustomLongListDetail"
+    },
+    "pages/CSS/style-isolation/comp-app.kt": {
+      "md5": "bf3afbc9b2981334882a2c3e7092f75e5ef5613d",
+      "class": "GenPagesCSSStyleIsolationCompApp"
+    },
+    "components/input-data/input-data.kt": {
+      "class": "GenComponentsInputDataInputData",
+      "md5": "eaea3b121333f34a0aeb3d372c13f085432bee5f"
+    },
+    "pages/CSS/margin/margin-left.kt": {
+      "class": "GenPagesCSSMarginMarginLeft",
+      "md5": "8090ff45f58b174626ce1393da2a4facedcaa236"
+    },
+    "pages/CSS/text/text-decoration-line.kt": {
+      "md5": "38ed59401319684453956ce44c8039d94634cfa0",
+      "class": "GenPagesCSSTextTextDecorationLine"
+    },
+    "pages/API/rpx2px/rpx2px.kt": {
+      "class": "GenPagesAPIRpx2pxRpx2px",
+      "md5": "83a6ae3b35e6bd13550747c7d678e18a01a09ca4"
+    },
+    "pages/API/is-simulator/is-simulator.kt": {
+      "class": "GenPagesAPIIsSimulatorIsSimulator",
+      "md5": "caead599bcec723eace0004000b88a26bd398871"
+    },
+    "pages/API/get-system-setting/get-system-setting.kt": {
+      "class": "GenPagesAPIGetSystemSettingGetSystemSetting",
+      "md5": "d9e41905e0ff002fbd0c3a6ca00ba38ad1ff1bd8"
+    },
+    "pages/API/create-request-permission-listener/create-request-permission-listener.kt": {
+      "md5": "31472baa3f567bbcb4a5f5a9f127100ed32f301c",
+      "class": "GenPagesAPICreateRequestPermissionListenerCreateRequestPermissionListener"
+    },
+    "pages/CSS/text/font-family-icon.kt": {
+      "md5": "5cb5e7bb35f2f2e788915f7f692077169013214c",
+      "class": "GenPagesCSSTextFontFamilyIcon"
+    },
+    "pages/component/image/image-large.kt": {
+      "class": "GenPagesComponentImageImageLarge",
+      "md5": "3475fdec8c48a13fb9d1e3322b372b028c22934d"
+    },
+    "pages/API/unicloud/unicloud/cloud-storage.kt": {
+      "class": "GenPagesAPIUnicloudUnicloudCloudStorage",
+      "md5": "6ae04725a368e1ac21f6ed47c520aa1ac467baef"
+    },
+    "pages/API/element-get-bounding-client-rect-async/element-get-bounding-client-rect-async.kt": {
+      "md5": "ca07572326d630d77a4f3dcbd6186caee5e4339b",
+      "class": "GenPagesAPIElementGetBoundingClientRectAsyncElementGetBoundingClientRectAsync"
+    },
+    "pages/component/ad/ad.kt": {
+      "class": "GenPagesComponentAdAd",
+      "md5": "27c7b2ec1539abe9ab4a2734b2ea9d5645b093a3"
+    },
+    "pages/template/custom-refresher/refresh-box/refresh-box.kt": {
+      "md5": "d371ec587cc5d6d8c8904d49782a4a580da64a80",
+      "class": "GenPagesTemplateCustomRefresherRefreshBoxRefreshBox"
+    },
+    "pages/component/list-view/issue-15701.kt": {
+      "md5": "d53055b21bdaddc0916f5fb10486758d9b23898f",
+      "class": "GenPagesComponentListViewIssue15701"
+    },
+    "pages/component/switch/switch.kt": {
+      "class": "GenPagesComponentSwitchSwitch",
+      "md5": "b544e0249d8b1bd85e015c9abad88e5b30410c04"
+    },
+    "pages/component/sticky-section/sticky-section.kt": {
+      "md5": "1654b8faac94ca13f32ae29b2c9c2945e24e67b7",
+      "class": "GenPagesComponentStickySectionStickySection"
+    },
+    "pages/CSS/padding/padding-bottom.kt": {
+      "md5": "d89945927e0035fe454548509ef05ce07244abac",
+      "class": "GenPagesCSSPaddingPaddingBottom"
+    },
+    "pages/CSS/flex/flex-basis.kt": {
+      "class": "GenPagesCSSFlexFlexBasis",
+      "md5": "08b117ee0da3ec57ab45a02121de19ea4deec7ae"
+    },
+    "uniCloud/cloudfunctions/GenCloudObjFacialRecognitionCo.kt": {
+      "class": "GenCloudObjFacialRecognitionCo",
+      "md5": "0332f4129e86ff82e61e0037fc10f1b3c90fecd4"
+    },
+    "pages/API/get-element-by-id/get-element-by-id-multiple-root-node.kt": {
+      "md5": "61fa8c74994d842b05270d0c25f37834d2c12ad5",
+      "class": "GenPagesAPIGetElementByIdGetElementByIdMultipleRootNode"
+    },
+    "pages/CSS/border/border-left.kt": {
+      "md5": "c22d80f3007e23ef87414aa9572aabf86277afde",
+      "class": "GenPagesCSSBorderBorderLeft"
+    },
+    "pages/API/action-sheet/action-sheet.kt": {
+      "md5": "e2945cdf480ed1af37eebf3dfdb6e367f0ad5969",
+      "class": "GenPagesAPIActionSheetActionSheet"
+    },
+    "pages/CSS/transform/rotate.kt": {
+      "class": "GenPagesCSSTransformRotate",
+      "md5": "10b1c1e0bffbacd690553ad30911995f3c8bbb24"
+    },
+    "pages/component/global-events/touch-events-preventDefault.kt": {
+      "md5": "0bd5c14051a8facfeb0bbe0b5d9aca71efa18aa7",
+      "class": "GenPagesComponentGlobalEventsTouchEventsPreventDefault"
+    },
+    "pages/CSS/margin/margin.kt": {
+      "class": "GenPagesCSSMarginMargin",
+      "md5": "8323863f4680568810dd42b4f1b3b1bbb5c388d6"
+    },
+    "pages/API/create-rewarded-video-ad/create-rewarded-video-ad.kt": {
+      "class": "GenPagesAPICreateRewardedVideoAdCreateRewardedVideoAd",
+      "md5": "6f856345e3359ea4b8c97fe2ad842927e0b4880b"
+    },
+    "pages/template/issue-14765/issue-14765.kt": {
+      "md5": "e6836797ce188f84ad69679c5028aa3d67450f16",
+      "class": "GenPagesTemplateIssue14765Issue14765"
+    },
+    "pages/API/privacy/privacy.kt": {
+      "class": "GenPagesAPIPrivacyPrivacy",
+      "md5": "3386f88742cdd3fa7744bb6cd49f01ba20a5bf5b"
+    },
+    "pages/template/radio-200/radio-200.kt": {
+      "class": "GenPagesTemplateRadio200Radio200",
+      "md5": "2902a85f604f3224dd9ce171ce43bbc1cc6e9984"
+    },
+    "pages/component/global-events/issue-17662.kt": {
+      "class": "GenPagesComponentGlobalEventsIssue17662",
+      "md5": "be7f9f0aefc2522d7c418f2dd7b940209bc077cd"
+    },
+    "pages/API/choose-image/choose-image.kt": {
+      "class": "GenPagesAPIChooseImageChooseImage",
+      "md5": "9a566e59c87bfbe6c7d9a4d562aa850a661afa70"
+    },
+    "pages/CSS/margin/margin-auto.kt": {
+      "class": "GenPagesCSSMarginMarginAuto",
+      "md5": "f549505b7b1f74a00797d45eb1d35b8e4d4374f8"
+    },
+    "pages/template/long-list-batch/long-list-batch.kt": {
+      "class": "GenPagesTemplateLongListBatchLongListBatch",
+      "md5": "6c5f555d9b7d22995d4a603586bf73cdf14071a1"
+    },
+    "pages/API/page-scroll-to/page-scroll-to.kt": {
+      "md5": "ad948a7240b4eb2f28b0f22ed4a5267ff03ee134",
+      "class": "GenPagesAPIPageScrollToPageScrollTo"
+    },
+    "pages/API/animate/animate.kt": {
+      "md5": "90ed43d37dfdeb1a5a08ddb3e67fa9c63f9c07ec",
+      "class": "GenPagesAPIAnimateAnimate"
+    },
+    "uni_modules/uni-rate/components/uni-rate/uni-rate.kt": {
+      "md5": "9c9b346c275236d834fb1cc414e45e5a9a2c6a5a",
+      "class": "GenUniModulesUniRateComponentsUniRateUniRate"
+    },
+    "pages/component/list-view/ListViewWrapper.kt": {
+      "class": "GenPagesComponentListViewListViewWrapper",
+      "md5": "ace5a8bbcf61bc77e26bc3c5546eb78ff9d6615d"
+    },
+    "pages/API/get-file-system-manager/filemanage.kt": {
+      "class": "GenPagesAPIGetFileSystemManagerFilemanage",
+      "md5": "ac98aafc79de31f404fca40ecc1ccc10673ab740"
+    },
+    "pages/component/loading/loading.kt": {
+      "class": "GenPagesComponentLoadingLoading",
+      "md5": "04e837daec11a1232e69d733493dea191b4cb3e0"
+    },
+    "pages/CSS/layout/width.kt": {
+      "md5": "6b4f59a1c330fe5fc4b67dd00a8e2a01d7ba95dc",
+      "class": "GenPagesCSSLayoutWidth"
+    },
+    "pages/template/swiper-list/swiper-list.kt": {
+      "class": "GenPagesTemplateSwiperListSwiperList",
+      "md5": "9d4a1ebf27af07a18d969b8f4968ef69fe66e5bb"
+    },
+    "pages/CSS/style-isolation/comp-isolated.kt": {
+      "md5": "e726d62e21a4d8450798d0e21ebb4c200f62b2c5",
+      "class": "GenPagesCSSStyleIsolationCompIsolated"
+    },
+    "pages/template/custom-tab-bar/custom-tab-bar-tab1.kt": {
+      "md5": "01d93ebd0554f73008e7e465581e544a09993cb3",
+      "class": "GenPagesTemplateCustomTabBarCustomTabBarTab1"
+    },
+    "pages/template/issue-27180/Comp.kt": {
+      "class": "GenPagesTemplateIssue27180Comp",
+      "md5": "21de1a8d28c66c71c82c341cca2949527295b458"
+    },
+    "pages/CSS/flex/justify-content.kt": {
+      "md5": "2ea2b37945882c8949604a42de0a90175a6f4e26",
+      "class": "GenPagesCSSFlexJustifyContent"
+    },
+    "pages/component/view/issue-20486.kt": {
+      "class": "GenPagesComponentViewIssue20486",
+      "md5": "e6bb5554506bc248490aa44350cb6a24ff2b3df5"
+    },
+    "pages/CSS/text/font-style.kt": {
+      "class": "GenPagesCSSTextFontStyle",
+      "md5": "916cfb236840f472a65349ea031368fd811039d2"
+    },
+    "pages/API/get-battery-info/get-battery-info.kt": {
+      "md5": "1dc757ae3583a6d29dbf62f8bf995d6ecdd9586d",
+      "class": "GenPagesAPIGetBatteryInfoGetBatteryInfo"
+    },
+    "pages/API/install-apk/install-apk.kt": {
+      "class": "GenPagesAPIInstallApkInstallApk",
+      "md5": "026d07e337404eb207d76941d24b9d90b600e5d3"
+    },
+    "pages/component/video/video.kt": {
+      "md5": "7edf3df94b8f2414639301720bc83b4f47183d22",
+      "class": "GenPagesComponentVideoVideo"
+    },
+    "pages/API/element-request-fullscreen/element-request-fullscreen-bugs.kt": {
+      "class": "GenPagesAPIElementRequestFullscreenElementRequestFullscreenBugs",
+      "md5": "30783dd6eedf4d93df44932f636b9ac4a297d68a"
+    },
+    "components/uni-back-arrow-circle/uni-back-arrow-circle.kt": {
+      "class": "GenComponentsUniBackArrowCircleUniBackArrowCircle",
+      "md5": "a3844de27e993f6a805df6464ab64c6ad858369a"
+    },
+    "pages/CSS/style-isolation/level-child.kt": {
+      "class": "GenPagesCSSStyleIsolationLevelChild",
+      "md5": "35cc639a93a0cddcf612ba7b606a2bbe13200a6c"
+    },
+    "pages/component/waterflow/waterflow.kt": {
+      "class": "GenPagesComponentWaterflowWaterflow",
+      "md5": "f4598d1a47254b0d4aeae4d1ac705f030477738a"
+    },
+    "pages/API/element-get-attribute/element-get-attribute.kt": {
+      "class": "GenPagesAPIElementGetAttributeElementGetAttribute",
+      "md5": "42676c2dd6f4e534b27ac5537663a014ab1ac8e8"
+    },
+    "pages/API/interceptor/interceptor.kt": {
+      "md5": "0cdd57471a8c88853d22529516eb170a281c180a",
+      "class": "GenPagesAPIInterceptorInterceptor"
+    },
+    "pages/CSS/border/border-radius.kt": {
+      "md5": "94539dd9e8203e10aab2675dcca699b88b14e10c",
+      "class": "GenPagesCSSBorderBorderRadius"
+    },
+    "uni_modules/native-time-picker/components/native-time-picker/native-time-picker.kt": {
+      "md5": "4a3ccbca5d5d914223feba69086ae74401d767c4",
+      "class": "GenUniModulesNativeTimePickerComponentsNativeTimePickerNativeTimePicker"
+    },
+    "pages/CSS/border/border-style.kt": {
+      "md5": "083276eac6bba7d728a7a971764e2c20bdbba74d",
+      "class": "GenPagesCSSBorderBorderStyle"
+    },
+    "pages/API/location-change/location-change.kt": {
+      "md5": "98c65f2538aea516eb59781efb120387c1faf9f0",
+      "class": "GenPagesAPILocationChangeLocationChange"
+    },
+    "pages/component/slider/slider-maxValue.kt": {
+      "md5": "d99561ceb007f9f74354702a8d967222c13ab478",
+      "class": "GenPagesComponentSliderSliderMaxValue"
+    },
+    "pages/component/navigator/navigate.kt": {
+      "md5": "e499dec1917eb95e9dccf6024f7588d4852a8dfb",
+      "class": "GenPagesComponentNavigatorNavigate"
+    },
+    "pages/component/unicloud-db/unicloud-db/contacts/detail.kt": {
+      "class": "GenPagesComponentUnicloudDbUnicloudDbContactsDetail",
+      "md5": "2c0639f473aceb3255a37787e7ee4f65adf6341b"
+    },
+    "pages/API/create-inner-audio-context/inner-audio-mult.kt": {
+      "md5": "f06fbf0d81a508632888d80c7f7b6e998ec3657e",
+      "class": "GenPagesAPICreateInnerAudioContextInnerAudioMult"
+    },
+    "pages/template/drop-card/drop-card.kt": {
+      "class": "GenPagesTemplateDropCardDropCard",
+      "md5": "5126a38fc835072dc7beb9def8479ead13323ffc"
+    },
+    "pages/component/list-view/issue-17030.kt": {
+      "md5": "b6e766907b112451a0094272eca5d40d05ad442f",
+      "class": "GenPagesComponentListViewIssue17030"
+    },
+    "pages/component/list-view/issue-2199-item.kt": {
+      "class": "GenPagesComponentListViewIssue2199Item",
+      "md5": "73f63c9a4696bce753d0de25b183594b826418de"
+    },
+    "uni_modules/uni-refresh-box/components/uni-refresh-box/uni-refresh-box.kt": {
+      "md5": "55fa28d32e5d90513c1917f0125a4334e8e8898c",
+      "class": "GenUniModulesUniRefreshBoxComponentsUniRefreshBoxUniRefreshBox"
+    },
+    "pages/template/navbar-lite/navbar-lite.kt": {
+      "md5": "8bef1a8630a409920b0d0fc57894841df42b5efa",
+      "class": "GenPagesTemplateNavbarLiteNavbarLite"
+    },
+    "uni_modules/native-button/components/native-button/native-button.kt": {
+      "class": "GenUniModulesNativeButtonComponentsNativeButtonNativeButton",
+      "md5": "9eef04cd803f339de72f67a1d2dca27488472e05"
+    },
+    "uni_modules/uni-openLocation/pages/openLocation/openLocation.kt": {
+      "class": "GenUniModulesUniOpenLocationPagesOpenLocationOpenLocation",
+      "md5": "5b5a7482a1c0923493e5d7b98d5b58b3887d6212"
+    },
+    "pages/component/live-player/live-player.kt": {
+      "md5": "4f883ca2c155382dc8a6916d23bd0bb741aba820",
+      "class": "GenPagesComponentLivePlayerLivePlayer"
+    },
+    "pages/component/swiper/swiper-anim.kt": {
+      "md5": "3e41d7ac1666d73205ae7aa8d42c47704ca29492",
+      "class": "GenPagesComponentSwiperSwiperAnim"
+    },
+    "pages/API/uni-resize-observer/uni-resize-observer.kt": {
+      "class": "GenPagesAPIUniResizeObserverUniResizeObserver",
+      "md5": "90ad2c1f5e549fb65f35b50a6e31781b5cb6431e"
+    },
+    "pages/component/list-view/issue-16938.kt": {
+      "md5": "6b175af9ea85a04a178c3148cef7382c11d4c8ef",
+      "class": "GenPagesComponentListViewIssue16938"
+    },
+    "pages/CSS/variable/variable.kt": {
+      "md5": "e40e706632fccdcb2b1c256b20ce492c8071b5be",
+      "class": "GenPagesCSSVariableVariable"
+    },
+    "pages/API/choose-location/choose-location.kt": {
+      "md5": "e64a7f3e1885ddbf4ba55408b9a39feef8db71dd",
+      "class": "GenPagesAPIChooseLocationChooseLocation"
+    },
+    "pages/API/get-app-authorize-setting/get-app-authorize-setting.kt": {
+      "md5": "66102214aa6436d8648f0bea366ee3d7ab4013c6",
+      "class": "GenPagesAPIGetAppAuthorizeSettingGetAppAuthorizeSetting"
+    },
+    "components/u-link/u-link.kt": {
+      "class": "GenComponentsULinkULink",
+      "md5": "0eca7f25b272c935679371286c17473cd1232b1a"
+    },
+    "pages/component/list-view/list-view-form-item.kt": {
+      "md5": "9970aed8306bb32fb0ba72d341bfb062e94084f3",
+      "class": "GenPagesComponentListViewListViewFormItem"
+    },
+    "pages/component/list-view/list-view-issue-17610.kt": {
+      "class": "GenPagesComponentListViewListViewIssue17610",
+      "md5": "e52a379fd1f0d022ae710ca8f5325f595944733b"
+    },
+    "pages/API/get-enter-options-sync/get-enter-options-sync.kt": {
+      "md5": "a44b84f831bb3eabbc75033f42d2ef9c9c24897a",
+      "class": "GenPagesAPIGetEnterOptionsSyncGetEnterOptionsSync"
+    },
+    "pages/component/list-view/issue-20688.kt": {
+      "md5": "3a30f976af1635e31c3d9cb20abca177798c0fe1",
+      "class": "GenPagesComponentListViewIssue20688"
+    },
+    "pages/tabBar/template.kt": {
+      "md5": "b7490b5beaac965d8023f7be916f22cb0a977003",
+      "class": "GenPagesTabBarTemplate"
+    },
+    "pages/CSS/border/border-right.kt": {
+      "class": "GenPagesCSSBorderBorderRight",
+      "md5": "f911f7c02bd101bfc0aabb1ea07e9dabef2479f0"
+    },
+    "pages/component/global-events/touch-events-case.kt": {
+      "class": "GenPagesComponentGlobalEventsTouchEventsCase",
+      "md5": "754ddc2611c506131f7db12ca53cb2c16d261f60"
+    },
+    "pages/component/map/map.kt": {
+      "md5": "7d265b922889919203b65fe566df5fca7adcbec8",
+      "class": "GenPagesComponentMapMap"
+    },
+    "pages/CSS/style-isolation/parent-child.kt": {
+      "md5": "fe1f58de0382ad53e37ec17fe2dbf7bb2b00fa5b",
+      "class": "GenPagesCSSStyleIsolationParentChild"
+    },
+    "pages/API/navigator/new-page/new-page-3.kt": {
+      "md5": "caddca819d0ad701cd6357e68bd7cd269e36308e",
+      "class": "GenPagesAPINavigatorNewPageNewPage3"
+    },
+    "pages/CSS/layout/opacity.kt": {
+      "class": "GenPagesCSSLayoutOpacity",
+      "md5": "8ffe632fcd248cf4dfe90b9bdd76233794108209"
+    },
+    "pages/component/image/image.kt": {
+      "md5": "e8e5bad42885af96933dbd2d2b3e277a9642037a",
+      "class": "GenPagesComponentImageImage"
+    },
+    "pages/component/form/form.kt": {
+      "md5": "c9441bb6bd9db7c8717134de526545ede46905e8",
+      "class": "GenPagesComponentFormForm"
+    },
+    "pages/template/switch-100/switch-100.kt": {
+      "class": "GenPagesTemplateSwitch100Switch100",
+      "md5": "28f8cfeec53c32e095af86988e223010733a9283"
+    },
+    "pages/CSS/border/dynamic-border.kt": {
+      "class": "GenPagesCSSBorderDynamicBorder",
+      "md5": "112fba9e7d73f2aef45315b2a3890b738f6904ec"
+    },
+    "pages/API/open-document/open-document.kt": {
+      "class": "GenPagesAPIOpenDocumentOpenDocument",
+      "md5": "4af3734db6c8f805fd41cd5e15acd454c8db3b70"
+    },
+    "pages/component/rich-text/rich-text-list.kt": {
+      "class": "GenPagesComponentRichTextRichTextList",
+      "md5": "40bccf4f1a6f0783a0aa19714e11fb86f8742d18"
+    },
+    "pages/component/scroll-view/issue-18773.kt": {
+      "class": "GenPagesComponentScrollViewIssue18773",
+      "md5": "47c7c079388f4111603dd0b840835d6f8eba08bb"
+    },
+    "pages/component/image/image-mode.kt": {
+      "md5": "f61a9f879bdb08055ec16daa641c767c13cf47a3",
+      "class": "GenPagesComponentImageImageMode"
+    },
+    "pages/component/checkbox/checkbox.kt": {
+      "md5": "2cfb18d39ab194605f3bc4cd9adb974d42e20fd4",
+      "class": "GenPagesComponentCheckboxCheckbox"
+    },
+    "pages/component/rich-text/rich-text-complex.kt": {
+      "class": "GenPagesComponentRichTextRichTextComplex",
+      "md5": "c32d92778f5987578571d3ed60a8569b4e49c88a"
+    },
+    "pages/CSS/layout/left.kt": {
+      "md5": "3ba865555bef1d467caca3ede34af71a189a3507",
+      "class": "GenPagesCSSLayoutLeft"
+    },
+    "pages/component/unicloud-db/unicloud-db/mixin-datacom/mixin-datacom.kt": {
+      "class": "GenPagesComponentUnicloudDbUnicloudDbMixinDatacomMixinDatacom",
+      "md5": "c72ce4b09c0c2da69e4a12d0df24d319198a76c4"
+    },
+    "pages/component/match-media/match-media.kt": {
+      "class": "GenPagesComponentMatchMediaMatchMedia",
+      "md5": "cf06948c2723a2cfd910a16d891a46e6ee66cf7c"
+    },
+    "pages/component/slider/slider.kt": {
+      "md5": "5b56b5c36668e7ea70a0dc000bbb7caec4205293",
+      "class": "GenPagesComponentSliderSlider"
+    },
+    "pages/API/get-file-system-manager/rename-issue-26433.kt": {
+      "md5": "d0558c23c443ab9beca5c721daf39ecae27859d4",
+      "class": "GenPagesAPIGetFileSystemManagerRenameIssue26433"
+    },
+    "pages/CSS/specificity/specificity.kt": {
+      "md5": "26db72ea91f15aab5a5dece9da83041c677c93c6",
+      "class": "GenPagesCSSSpecificitySpecificity"
+    },
+    "pages/component/swiper/swiper.kt": {
+      "class": "GenPagesComponentSwiperSwiper",
+      "md5": "698e22941ce67b1186cd7772aa49126696ce6a69"
+    },
+    "pages/component/global-events/issue-25381.kt": {
+      "class": "GenPagesComponentGlobalEventsIssue25381",
+      "md5": "c53677c09ca6d2596acd5b2d4cfbe05df8112567"
+    },
+    "pages/template/custom-long-list/custom-long-list.kt": {
+      "class": "GenPagesTemplateCustomLongListCustomLongList",
+      "md5": "f24f81675314bf9847456b3b1fd4319a5c8c9837"
+    },
+    "components/boolean-data/boolean-data.kt": {
+      "md5": "61593a8c5e96dc6f8edf8c3767ab7b83374d8415",
+      "class": "GenComponentsBooleanDataBooleanData"
+    },
+    "pages/API/connect-event-source/connect-event-source.kt": {
+      "class": "GenPagesAPIConnectEventSourceConnectEventSource",
+      "md5": "fc5e1da851493e2c750df98d858a7de6837a2499"
+    },
+    "pages/API/create-selector-query/selector-query-child-multi.kt": {
+      "md5": "2344f48f21c288cdcac4472b7194816ceed9033b",
+      "class": "GenPagesAPICreateSelectorQuerySelectorQueryChildMulti"
+    },
+    "pages/API/get-window-info/window-area.kt": {
+      "class": "GenPagesAPIGetWindowInfoWindowArea",
+      "md5": "effb75b28cf060f4358b727e726e180af868502a"
+    },
+    "pages/CSS/box-sizing/box-sizing.kt": {
+      "class": "GenPagesCSSBoxSizingBoxSizing",
+      "md5": "e87517bc4f4cf547b8110525c11309f9cc2f517f"
+    },
+    "pages/API/element-draw/element-draw.kt": {
+      "class": "GenPagesAPIElementDrawElementDraw",
+      "md5": "13e9b5d697befbe26857c66a3906de7f1a6a03f7"
+    },
+    "pages/component/image/image-orientation.kt": {
+      "md5": "14e48b7d4c2f6528ed7726c6ee9aaa9edb3aa581",
+      "class": "GenPagesComponentImageImageOrientation"
+    },
+    "pages/component/canvas/canvas/doodle.kt": {
+      "class": "GenPagesComponentCanvasCanvasDoodle",
+      "md5": "08a240299b026356bd8d76fae0c04f6f040a2c2e"
+    },
+    "pages/component/live-pusher/live-pusher.kt": {
+      "md5": "e0cedb5bd499aab21ab7c22b1987f180863ba5ce",
+      "class": "GenPagesComponentLivePusherLivePusher"
+    },
+    "pages/CSS/function/rgba.kt": {
+      "md5": "8fdd091d160d23ef55be9b1bd1c53bb852edcf43",
+      "class": "GenPagesCSSFunctionRgba"
+    },
+    "pages/component/global-events/touch-events.kt": {
+      "md5": "13d9c9db65504ebba5d59aa36e8f68009621d994",
+      "class": "GenPagesComponentGlobalEventsTouchEvents"
+    },
+    "pages/API/request-payment/request-payment/order-detail.kt": {
+      "md5": "0b4eb3bdaffabc2ecd0dbac71543aec8595f2aa1",
+      "class": "GenPagesAPIRequestPaymentRequestPaymentOrderDetail"
+    },
+    "pages/template/checkbox-200/checkbox-200.kt": {
+      "md5": "6be76dc4dcee1e40a5f83725e7a2156ce2d42551",
+      "class": "GenPagesTemplateCheckbox200Checkbox200"
+    },
+    "pages/API/create-worker/uts-create-worker.kt": {
+      "class": "GenPagesAPICreateWorkerUtsCreateWorker",
+      "md5": "0b94f83f06c9b4b70554b4f54a6e19b74c3edd63"
+    },
+    "pages/API/storage/storagemanage.kt": {
+      "class": "GenPagesAPIStorageStoragemanage",
+      "md5": "2e02e6e1f5bd28ae2a342d11e30bd67d5d88f51e"
+    },
+    "pages/API/unicloud/unicloud/cloud-object.kt": {
+      "class": "GenPagesAPIUnicloudUnicloudCloudObject",
+      "md5": "0cab05d9d1a353c1d4e735a8f7cc6605ce343211"
+    },
+    "pages/tabBar/API.kt": {
+      "md5": "c0cc09c776c5aa23134f9a2b65fe631c6dbd0e67",
+      "class": "GenPagesTabBarAPI"
+    },
+    "components/issue-21223-comp/issue-21223-comp.kt": {
+      "class": "GenComponentsIssue21223CompIssue21223Comp",
+      "md5": "45ea8f34ea55dc19f34754982d344b57988d7e95"
+    },
+    "pages/component/list-view/list-view.kt": {
+      "md5": "e3222569a8c68d7036b20d7b495ec986ca47cc99",
+      "class": "GenPagesComponentListViewListView"
+    },
+    "pages/API/preview-image/preview-image-multi.kt": {
+      "md5": "cee6e22bc865446fe2a96b655bc71cd228b259a7",
+      "class": "GenPagesAPIPreviewImagePreviewImageMulti"
+    },
+    "uni_modules/test-image-path/components/test-image-path/test-image-path.kt": {
+      "class": "GenUniModulesTestImagePathComponentsTestImagePathTestImagePath",
+      "md5": "abf24337440ecb2e9e7de6ee444d01e930010f72"
+    },
+    "pages/component/navigator/redirect.kt": {
+      "class": "GenPagesComponentNavigatorRedirect",
+      "md5": "49654bde712ecf6a4073219e66e189d46d16bdbf"
+    },
+    "pages/component/view/view.kt": {
+      "md5": "5be4c54a20fbb0bb4f83682d5a04638d9baaf28f",
+      "class": "GenPagesComponentViewView"
+    },
+    "uni_modules/uni-recycle-view/components/uni-recycle-view/uni-recycle-view.kt": {
+      "md5": "4b256a8b6b459012ba480cc72ee8ceba52332e36",
+      "class": "GenUniModulesUniRecycleViewComponentsUniRecycleViewUniRecycleView"
+    },
+    "pages/CSS/text/text-shadow.kt": {
+      "class": "GenPagesCSSTextTextShadow",
+      "md5": "058512ecf74ff76eb4e6acd0020bc8110098a6ef"
+    },
+    "pages/component/text/child.kt": {
+      "md5": "c0b85e666706e4651f456be9c96deba0764d6794",
+      "class": "GenPagesComponentTextChild"
+    },
+    "pages/CSS/text/font-weight.kt": {
+      "class": "GenPagesCSSTextFontWeight",
+      "md5": "952956de8cb30da71964b4dd0ea44a5bbe832957"
+    },
+    "pages/component/list-view/list-view-issue-17610-comp.kt": {
+      "md5": "ba83614fdd7553b65c64e43ed528969708a31f40",
+      "class": "GenPagesComponentListViewListViewIssue17610Comp"
+    },
+    "pages/CSS/style-isolation/child-multi-tag.kt": {
+      "md5": "33a9aa2345c267a5421e68803aa84ee0634b35b2",
+      "class": "GenPagesCSSStyleIsolationChildMultiTag"
+    },
+    "uniCloud/cloudfunctions/GenCloudObjUniMapCo.kt": {
+      "md5": "da833679483cc9cfd73d9ee29022675d5210eee8",
+      "class": "GenCloudObjUniMapCo"
+    },
+    "pages/template/test-background-color-content/test-background-color-content.kt": {
+      "md5": "864e9259c356f61b481d3d33d622c3145c7228ae",
+      "class": "GenPagesTemplateTestBackgroundColorContentTestBackgroundColorContent"
+    },
+    "pages/component/list-view/list-view-multiplex-input.kt": {
+      "md5": "cb38cf2b73996dc63f8658aae97b34210ce56655",
+      "class": "GenPagesComponentListViewListViewMultiplexInput"
+    },
+    "pages/component/picker-view/wrap-picker-view.kt": {
+      "class": "GenPagesComponentPickerViewWrapPickerView",
+      "md5": "006c9a7eb15f4eb56e2404fe858789345a87ee93"
+    },
+    "pages/CSS/transition/transition-delay.kt": {
+      "class": "GenPagesCSSTransitionTransitionDelay",
+      "md5": "52a9191033e5bb37842848237e90cedbe4be3dcf"
+    },
+    "pages/component/share-element/share-element-to.kt": {
+      "md5": "70fc76569e9248ec2aa65e2d888884f68527aee6",
+      "class": "GenPagesComponentShareElementShareElementTo"
+    },
+    "pages/component/global-events/global-events.kt": {
+      "md5": "d4fe202e0928fbd0a009aa5df57a403e8db674ba",
+      "class": "GenPagesComponentGlobalEventsGlobalEvents"
+    },
+    "pages/template/long-rich-text/long-rich-text.kt": {
+      "class": "GenPagesTemplateLongRichTextLongRichText",
+      "md5": "7d0ed04568fa96778b52ce9e62f879eee319a16f"
+    },
+    "pages/CSS/border/border.kt": {
+      "class": "GenPagesCSSBorderBorder",
+      "md5": "049bd07cc2eedf47c70872438bdf5b543568758a"
+    },
+    "pages/CSS/flex/flex-grow.kt": {
+      "class": "GenPagesCSSFlexFlexGrow",
+      "md5": "1be5b65fa69c654d963861f9b811e0212e0cf975"
+    },
+    "pages/API/loading/loading.kt": {
+      "class": "GenPagesAPILoadingLoading",
+      "md5": "e339553b089d042182e38269d99d056632f18351"
+    },
+    "pages/template/issue-27180/CompA.kt": {
+      "class": "GenPagesTemplateIssue27180CompA",
+      "md5": "de8083480ae22b5f62fa9a14e0e62e177c13ced8"
+    },
+    "pages/CSS/function/url.kt": {
+      "class": "GenPagesCSSFunctionUrl",
+      "md5": "07a1c4a871e7ad07017da46980855e6eeeb5210c"
+    },
+    "pages/component/input/input-performance.kt": {
+      "md5": "ca513c08e41e58199cfa183aa47fa379746640c8",
+      "class": "GenPagesComponentInputInputPerformance"
+    },
+    "pages/API/get-current-pages/get-current-pages.kt": {
+      "class": "GenPagesAPIGetCurrentPagesGetCurrentPages",
+      "md5": "2c5ecfa9b68a02e1576c5789bc7d905debe808eb"
+    },
+    "pages/API/create-inner-audio-context/create-inner-audio-context.kt": {
+      "md5": "878c231fa6f097fe44031d465642eb86685ccae8",
+      "class": "GenPagesAPICreateInnerAudioContextCreateInnerAudioContext"
+    },
+    "pages/API/element-get-bounding-client-rect-async/child.kt": {
+      "class": "GenPagesAPIElementGetBoundingClientRectAsyncChild",
+      "md5": "d4751bf153ef5132cc8d20c3800365eab9aedd16"
+    },
+    "uni_modules/uni-nav-bar/components/uni-nav-bar/uni-nav-bar.kt": {
+      "md5": "a5437c1e5edfc2dd3801609420d808f21cbc498d",
+      "class": "GenUniModulesUniNavBarComponentsUniNavBarUniNavBar"
+    },
+    "pages/CSS/display/flex.kt": {
+      "md5": "67e300892045af96ffb161ad1698162ef34f016e",
+      "class": "GenPagesCSSDisplayFlex"
+    },
+    "pages/template/custom-tab-bar/custom-tab-bar-tab2.kt": {
+      "md5": "6ad9a17fcb827b8f99a3709ef77d95394ff66650",
+      "class": "GenPagesTemplateCustomTabBarCustomTabBarTab2"
+    },
+    "pages/template/long-waterflow-nested/long-waterflow-page.kt": {
+      "md5": "7612cae26a31e355716f22a4f2f9d5571847be55",
+      "class": "GenPagesTemplateLongWaterflowNestedLongWaterflowPage"
+    },
+    "pages/API/base64/base64.kt": {
+      "md5": "d77c0be91f24955fea4f21ef9fad92a9381b58e8",
+      "class": "GenPagesAPIBase64Base64"
+    },
+    "pages/CSS/display/none.kt": {
+      "md5": "b2245f547d6588f49b352ff7085fc86bac8f74ed",
+      "class": "GenPagesCSSDisplayNone"
+    },
+    "uni_modules/uni-upgrade-center-app/pages/uni-app-x/upgrade-popup.kt": {
+      "class": "GenUniModulesUniUpgradeCenterAppPagesUniAppXUpgradePopup",
+      "md5": "9ea9a719ba0a8d2241222fdc3f7d478d05c47ca2"
+    },
+    "pages/API/request/request.kt": {
+      "md5": "ad34432b3ff95ca31dc13498a7b02dfdf0385c26",
+      "class": "GenPagesAPIRequestRequest"
+    },
+    "pages/API/compress-video/compress-video.kt": {
+      "md5": "318e857800e6b5d350733eb0237f322e2a3f51e0",
+      "class": "GenPagesAPICompressVideoCompressVideo"
+    },
+    "pages/API/upload-file/upload-file.kt": {
+      "md5": "016dda13b23494013bc01c6a00371c69697cabbe",
+      "class": "GenPagesAPIUploadFileUploadFile"
+    },
+    "pages/component/global-events/transition-events.kt": {
+      "class": "GenPagesComponentGlobalEventsTransitionEvents",
+      "md5": "b1e93435d6a7bc5511ceccefaadea0cedd0988c1"
+    },
+    "pages/API/dialog-page/dialog-4.kt": {
+      "md5": "57b087e2399679f4c12b9cde29d03c4d8ca4859a",
+      "class": "GenPagesAPIDialogPageDialog4"
+    },
+    "pages/component/image/image-format.kt": {
+      "md5": "1e733a04c5c91bcf589bf5585d50d2c9b6490f2b",
+      "class": "GenPagesComponentImageImageFormat"
+    },
+    "pages/API/get-window-info/get-window-info.kt": {
+      "md5": "c3260d926cd627f17b51c7f84428bbc6b4904700",
+      "class": "GenPagesAPIGetWindowInfoGetWindowInfo"
+    },
+    "pages/component/camera/camera.kt": {
+      "class": "GenPagesComponentCameraCamera",
+      "md5": "84e86d7c41027c854682140b4ae3cee55d763797"
+    },
+    "pages/template/ai-chat/ai-chat.kt": {
+      "md5": "1bb670a00a6137c64b9565b80ca0314c4c361126",
+      "class": "GenPagesTemplateAiChatAiChat"
+    },
+    "pages/component/ad/video-ad.kt": {
+      "class": "GenPagesComponentAdVideoAd",
+      "md5": "de4d35bf34804780e85ddedec290b5fc99f4566f"
+    },
+    "pages/component/share-element/share-element.kt": {
+      "class": "GenPagesComponentShareElementShareElement",
+      "md5": "df9ffb3c7d704dc951434c2813aa4dd9b13097b7"
+    },
+    "pages/template/half-screen/half-screen.kt": {
+      "md5": "cfc65831e7632d6b3f0ae0ec4af5f5bd8ed455e7",
+      "class": "GenPagesTemplateHalfScreenHalfScreen"
+    },
+    "pages/component/list-view/list-view-multiplex.kt": {
+      "class": "GenPagesComponentListViewListViewMultiplex",
+      "md5": "b5d8cfc107de93d23fde73c16d9a3c2cc388da07"
+    },
+    "pages/API/request-payment/request-payment/request-payment-uni-pay.kt": {
+      "class": "GenPagesAPIRequestPaymentRequestPaymentRequestPaymentUniPay",
+      "md5": "69bd2a2650dbdefef7ef82413b12adda70b867cc"
+    },
+    "pages/component/navigator/navigator.kt": {
+      "class": "GenPagesComponentNavigatorNavigator",
+      "md5": "5e25d5d5e44b40d388193ded0b461440667c334a"
+    },
+    "pages/component/list-view/issue-13858.kt": {
+      "md5": "a02732b35faf034588a009873d6a60827505fbbc",
+      "class": "GenPagesComponentListViewIssue13858"
+    },
+    "components/uni-collapse/uni-collapse.kt": {
+      "md5": "f715f1ad5e73c5443670b49f653e1c09c16a16fb",
+      "class": "GenComponentsUniCollapseUniCollapse"
+    },
+    "uniCloud/cloudfunctions/GenCloudObjUniPayCo.kt": {
+      "md5": "c8aae15aca98d39102dfec347f369c99ffde7425",
+      "class": "GenCloudObjUniPayCo"
+    },
+    "pages/component/view/child.kt": {
+      "class": "GenPagesComponentViewChild",
+      "md5": "cf231a51afcd636f9203991a019bfd3a30d368b7"
+    },
+    "pages/CSS/flex/flex-direction.kt": {
+      "class": "GenPagesCSSFlexFlexDirection",
+      "md5": "ce60fc53629284d0f88834c9809d3e7aa7c27a51"
+    },
+    "pages/component/button/buttonstatus.kt": {
+      "md5": "5c2960298f0c35d4ee3e011ef671833f187951aa",
+      "class": "GenPagesComponentButtonButtonstatus"
+    },
+    "pages/template/swiper-vertical-video/comment-panel.kt": {
+      "md5": "6a5172eb77ed909391eef165843b877b2cdc2219",
+      "class": "GenPagesTemplateSwiperVerticalVideoCommentPanel"
+    },
+    "pages/API/create-selector-query/nodes-info-child.kt": {
+      "class": "GenPagesAPICreateSelectorQueryNodesInfoChild",
+      "md5": "32dbe42eacf5d3394048b9fbc210f21172d27b89"
+    },
+    "pages/CSS/overflow/overflow-visible-event.kt": {
+      "md5": "a0e0cc2b59d914dfefd6d3e8a7525e9694578bcd",
+      "class": "GenPagesCSSOverflowOverflowVisibleEvent"
+    },
+    "uniCloud/cloudfunctions/GenCloudObjUniLoginTestCo.kt": {
+      "class": "GenCloudObjUniLoginTestCo",
+      "md5": "b7854364831478a058bffa6f19f36bd5f8935935"
+    },
+    "pages/component/sticky-section/issues-16118.kt": {
+      "class": "GenPagesComponentStickySectionIssues16118",
+      "md5": "304d56ccd173e24ebdf7f9e6105369175cd74a1c"
+    },
+    "pages/component/ad/landscape-video-ad.kt": {
+      "class": "GenPagesComponentAdLandscapeVideoAd",
+      "md5": "56383ab6fd8c552fed551616ad6cce614813122e"
+    },
+    "uniCloud/cloudfunctions/GenCloudObjEncryptionObject.kt": {
+      "md5": "9dca682bd51045787e063561749d1143898428c2",
+      "class": "GenCloudObjEncryptionObject"
+    },
+    "pages/API/get-uni-verify-manager/uni-verify-custom-page.kt": {
+      "md5": "11801800b1ec9408334567c06ffe0448a278ab55",
+      "class": "GenPagesAPIGetUniVerifyManagerUniVerifyCustomPage"
+    },
+    "pages/template/long-list-nested/long-list-nested.kt": {
+      "md5": "5055b341c8d835d3f365ee21b04d0b6319b7e9d7",
+      "class": "GenPagesTemplateLongListNestedLongListNested"
+    },
+    "pages/CSS/transform/translate.kt": {
+      "md5": "ad006d6751ee395ecaf784cf497d31f603ee81bf",
+      "class": "GenPagesCSSTransformTranslate"
+    },
+    "pages/API/get-network-type/get-network-type.kt": {
+      "md5": "ff78644d90db6aa70254fee74ed6c7e7ef3f5d73",
+      "class": "GenPagesAPIGetNetworkTypeGetNetworkType"
+    },
+    "pages/API/storage/storage.kt": {
+      "md5": "2769f259d7ae7ba68cf456b04cf1ff8bfdb1ed53",
+      "class": "GenPagesAPIStorageStorage"
+    },
+    "pages/API/create-inner-audio-context/inner-audio-path.kt": {
+      "md5": "edaff128917ec7acc5dcc422d7ab34884a35a38c",
+      "class": "GenPagesAPICreateInnerAudioContextInnerAudioPath"
+    },
+    "pages/component/canvas/canvas.kt": {
+      "md5": "f23c1523be8f233dc57b742fee762fbb7d87179e",
+      "class": "GenPagesComponentCanvasCanvas"
+    },
+    "pages/API/dialog-page/dialog-page.kt": {
+      "md5": "1ee39fe987703f0bda4769d595be401a2fcb4289",
+      "class": "GenPagesAPIDialogPageDialogPage"
+    },
+    "pages/API/navigator/new-page/onLoad.kt": {
+      "class": "GenPagesAPINavigatorNewPageOnLoad",
+      "md5": "6a93d7f7a698658b1b4f98890e112861160810bc"
+    },
+    "pages/component/input/issues22088.kt": {
+      "md5": "e2f6ee77834ffd48dd5ee24c6806c8cc4ed7c9d8",
+      "class": "GenPagesComponentInputIssues22088"
+    },
+    "pages/CSS/text/line-height.kt": {
+      "md5": "9f5f33b70618506e2cce8ab1adf3b3f8312e9e7f",
+      "class": "GenPagesCSSTextLineHeight"
+    },
+    "pages/component/scroll-view/scroll-view-refresher.kt": {
+      "md5": "8ec27985b8c400d8dcfca6ebfed10acef0ff4e2b",
+      "class": "GenPagesComponentScrollViewScrollViewRefresher"
+    },
+    "pages/component/list-view/list-view-with-type.kt": {
+      "class": "GenPagesComponentListViewListViewWithType",
+      "md5": "d8b6ca58e28b8b61a7e1b8ac2620ce7f8543baad"
+    },
+    "pages/API/compress-image/compress-image.kt": {
+      "md5": "9c499b099213c5ccc6e7bc9ee1f2d22998325b1a",
+      "class": "GenPagesAPICompressImageCompressImage"
+    },
+    "pages/component/view/issue-21144.kt": {
+      "md5": "65666ab416c479b9b7b870dc2b9f90865c36eb0b",
+      "class": "GenPagesComponentViewIssue21144"
+    },
+    "pages/component/view/issue-19746.kt": {
+      "class": "GenPagesComponentViewIssue19746",
+      "md5": "1c58d10c3e0cdcfc7b68ec95bedb266238daff2c"
+    },
+    "pages/component/list-view/list-view-children-if-show.kt": {
+      "md5": "99748d2966158cc0ae06caa2408eb1edf1392d10",
+      "class": "GenPagesComponentListViewListViewChildrenIfShow"
+    },
+    "pages/API/get-launch-options-sync/get-launch-options-sync.kt": {
+      "class": "GenPagesAPIGetLaunchOptionsSyncGetLaunchOptionsSync",
+      "md5": "6571fb48dfa4ea0a9ec5880e4d9affc172263034"
+    },
+    "pages/API/pull-down-refresh/pull-down-refresh.kt": {
+      "class": "GenPagesAPIPullDownRefreshPullDownRefresh",
+      "md5": "30253d3a7c3b76c570e3836560dcef1832bb577f"
+    },
+    "pages/component/web-view/web-view/web-view-local.kt": {
+      "md5": "ef364fd9785073e666bb9c544b58ea8fdfdb8e09",
+      "class": "GenPagesComponentWebViewWebViewWebViewLocal"
+    },
+    "pages/API/get-native-view/element-getnativeview.kt": {
+      "md5": "8226fb274f46fa344808c8f993bebcc0abae04ab",
+      "class": "GenPagesAPIGetNativeViewElementGetnativeview"
+    },
+    "pages/API/get-app/get-app.kt": {
+      "md5": "68dbe6559e600500e23dcc5045ce40a2f9ab1ab4",
+      "class": "GenPagesAPIGetAppGetApp"
+    },
+    "pages/API/get-image-info/get-image-info.kt": {
+      "class": "GenPagesAPIGetImageInfoGetImageInfo",
+      "md5": "30b69ee2fdb31438b0635b8bc1b54a44d95264e2"
+    },
+    "pages/CSS/border/complex-border/complex-border.kt": {
+      "class": "GenPagesCSSBorderComplexBorderComplexBorder",
+      "md5": "99a7e9f6b36900dd1c3fbb6473bc626cfc5a706f"
+    },
+    "pages/component/text/issues18068.kt": {
+      "md5": "5cf7c674e5774b369443759437f32b485d7cc89d",
+      "class": "GenPagesComponentTextIssues18068"
+    },
+    "pages/CSS/function/function.kt": {
+      "md5": "c65b79bec56947a1da2cf119b5e39abcca580a54",
+      "class": "GenPagesCSSFunctionFunction"
+    },
+    "pages/CSS/layout/max-height.kt": {
+      "class": "GenPagesCSSLayoutMaxHeight",
+      "md5": "1e7e42714e30458827922c209f311c0006bedc21"
+    },
+    "pages/API/load-font-face/load-font-face-child.kt": {
+      "class": "GenPagesAPILoadFontFaceLoadFontFaceChild",
+      "md5": "0668714e5f8ed49bc0cf091bb3bba94a59c0fa0e"
+    },
+    "pages/component/image/image-long.kt": {
+      "md5": "40e1907b83033161bdf3fc792d523a8ecaf3b9a7",
+      "class": "GenPagesComponentImageImageLong"
+    },
+    "pages/template/long-list-deleteable/long-list-deleteable.kt": {
+      "md5": "2efbac59bea6d3bbcc835584fd34e3d0a00f236f",
+      "class": "GenPagesTemplateLongListDeleteableLongListDeleteable"
+    },
+    "pages/CSS/background/background-color.kt": {
+      "md5": "03b42a3a98a139a7827d6b43eedba2ddfaab63a9",
+      "class": "GenPagesCSSBackgroundBackgroundColor"
+    },
+    "pages/template/scroll-fold-nav/scroll-fold-nav.kt": {
+      "class": "GenPagesTemplateScrollFoldNavScrollFoldNav",
+      "md5": "22ae2eff49258f029d8abb7423b966717a498b96"
+    },
+    "pages/component/share-element/share-element-with-swiper.kt": {
+      "class": "GenPagesComponentShareElementShareElementWithSwiper",
+      "md5": "a3ed5ed7f7026d4548c3f5f9d07c3841d4eaad63"
+    },
+    "pages/component/slider/slider-in-swiper.kt": {
+      "md5": "712485b80d30a2a715e8ef301564cc174b983eae",
+      "class": "GenPagesComponentSliderSliderInSwiper"
+    },
+    "pages/API/make-phone-call/make-phone-call.kt": {
+      "class": "GenPagesAPIMakePhoneCallMakePhoneCall",
+      "md5": "a04dc90d076dd0ed72c9773c860fe9022a161045"
+    },
+    "pages/CSS/transform/scale.kt": {
+      "class": "GenPagesCSSTransformScale",
+      "md5": "c286d5f95350125087d3f7a9d9349f9b4448f08b"
+    },
+    "pages/component/list-view/issue-2199.kt": {
+      "class": "GenPagesComponentListViewIssue2199",
+      "md5": "640f0af20e926abb8530a7e0ca0e8c5082919d73"
+    },
+    "pages/CSS/style-isolation/level.kt": {
+      "class": "GenPagesCSSStyleIsolationLevel",
+      "md5": "f152989e0afc50597f92d49486ad443fb4111fb5"
+    },
+    "pages/component/unicloud-db/unicloud-db/contacts/edit.kt": {
+      "md5": "aeae63f0128dbe13b4ce68cb257a217730565eec",
+      "class": "GenPagesComponentUnicloudDbUnicloudDbContactsEdit"
+    },
+    "pages/component/global-events/global-events-transform.kt": {
+      "md5": "aeee0af6d33835d692d399ac521e10e0666142d4",
+      "class": "GenPagesComponentGlobalEventsGlobalEventsTransform"
+    },
+    "pages/CSS/layout/position.kt": {
+      "md5": "7968fd328536bd82fa82af408e60339f28931380",
+      "class": "GenPagesCSSLayoutPosition"
+    },
+    "uni_modules/uni-pay-x/pages/success/success.kt": {
+      "class": "GenUniModulesUniPayXPagesSuccessSuccess",
+      "md5": "d86946ec2d3789bbc208c4bb17f14bc1ca5e332c"
+    },
+    "pages/component/ad/portrait-video-ad.kt": {
+      "class": "GenPagesComponentAdPortraitVideoAd",
+      "md5": "51e37ab603b86e22b1c102e7c3cbd67949aa2122"
+    },
+    "pages/API/get-background-audio-manager/get-background-audio-manager.kt": {
+      "md5": "7685977ad5b3e83097ebcfd6e46c3ef4e1e8e163",
+      "class": "GenPagesAPIGetBackgroundAudioManagerGetBackgroundAudioManager"
+    },
+    "pages/API/get-video-info/get-video-info.kt": {
+      "md5": "fe7a6be668bf6a657dbe832820d2d84836024564",
+      "class": "GenPagesAPIGetVideoInfoGetVideoInfo"
+    },
+    "pages/component/picker-view/picker-view.kt": {
+      "class": "GenPagesComponentPickerViewPickerView",
+      "md5": "63d373418ae8c84904d13ca002591d435b346ac5"
+    },
+    "pages/API/clipboard/clipboard.kt": {
+      "md5": "e0fb7bb504fa3a425a9c4b38b855eb8f5e68f4ee",
+      "class": "GenPagesAPIClipboardClipboard"
+    },
+    "pages/API/dialog-page/dialog-6.kt": {
+      "class": "GenPagesAPIDialogPageDialog6",
+      "md5": "f015c9448073fd61f03b401094d9b540d1df95fd"
+    },
+    "pages/component/textarea/textarea-performance.kt": {
+      "class": "GenPagesComponentTextareaTextareaPerformance",
+      "md5": "29a97b11dddb8608f4a12d4baf890922f628ec21"
+    },
+    "pages/template/issue-25934/test-comp.kt": {
+      "class": "GenPagesTemplateIssue25934TestComp",
+      "md5": "68d191c61d80c5329079e41b26247564c0cd5cf9"
+    },
+    "pages/API/interceptor/page1.kt": {
+      "class": "GenPagesAPIInterceptorPage1",
+      "md5": "ccafc859b2ef1a56161138e1855d2c9fff2eb24d"
+    },
+    "pages/component/video/video-dialog-page.kt": {
+      "md5": "fc4f356a1eb4ac944c20d974fef72e856dbf222a",
+      "class": "GenPagesComponentVideoVideoDialogPage"
+    },
+    "pages/API/create-worker/create-worker.kt": {
+      "md5": "a8ab052ea505500adcb4ee203eb0237622885e34",
+      "class": "GenPagesAPICreateWorkerCreateWorker"
+    },
+    "pages/template/custom-tab-bar/custom-tab-bar.kt": {
+      "md5": "a34f1b3b43cbf4ee29a1bbc64a9dfc21a0afaadb",
+      "class": "GenPagesTemplateCustomTabBarCustomTabBar"
+    },
+    "pages/component/native-view/native-view.kt": {
+      "class": "GenPagesComponentNativeViewNativeView",
+      "md5": "9bb0894758495c193c2e6017eef4b09c64661eae"
+    },
+    "pages/CSS/variable/custom_variable.kt": {
+      "class": "GenPagesCSSVariableCustomVariable",
+      "md5": "98b9dc08a3a8e43de4dab022edb772f735e12e6a"
+    },
+    "pages/API/choose-media/fullscreen-video.kt": {
+      "class": "GenPagesAPIChooseMediaFullscreenVideo",
+      "md5": "91c6776fe86e3ea4b150df7db42d5db668bc66c7"
+    },
+    "pages/component/native-view/native-view-time-picker-dialog.kt": {
+      "md5": "3fab68bd104612d1820b74b3b8aaf56d00251163",
+      "class": "GenPagesComponentNativeViewNativeViewTimePickerDialog"
+    },
+    "pages/component/progress/progress.kt": {
+      "md5": "8d7b01b1223927902e6a6c56e64326eb21c5e4ed",
+      "class": "GenPagesComponentProgressProgress"
+    },
+    "uniCloud/cloudfunctions/GenCloudObjTodo.kt": {
+      "class": "GenCloudObjTodo",
+      "md5": "ca5ab3b30a50402a67305c416bd6953f2317b90a"
+    },
+    "pages/component/nested-scroll-body/nested-scroll-body.kt": {
+      "class": "GenPagesComponentNestedScrollBodyNestedScrollBody",
+      "md5": "1ee14a78f9e165b5c22f5dbf62fb20603480b09b"
+    },
+    "pages/CSS/layout/top.kt": {
+      "md5": "ecdb9ad715bf4082d511e39c3b3ebded7f9e1fc6",
+      "class": "GenPagesCSSLayoutTop"
+    },
+    "components/custom-recycle-view-buttons/custom-recycle-view-buttons.kt": {
+      "class": "GenComponentsCustomRecycleViewButtonsCustomRecycleViewButtons",
+      "md5": "73250da0c86ebeec4dd5bc391a277891952efdab"
+    },
+    "pages/API/get-system-info/get-system-info.kt": {
+      "md5": "a9df2271a60750ccb80b4d1d897dcc592b3abe7f",
+      "class": "GenPagesAPIGetSystemInfoGetSystemInfo"
+    },
+    "pages/API/facial-recognition-meta-info/facial-recognition-meta-info.kt": {
+      "md5": "505a68c776c36f894e82b459ba34fde5f7e9a693",
+      "class": "GenPagesAPIFacialRecognitionMetaInfoFacialRecognitionMetaInfo"
+    },
+    "pages/CSS/flex/flex-shrink.kt": {
+      "class": "GenPagesCSSFlexFlexShrink",
+      "md5": "3308876563fee80817b71068e280324064552767"
+    },
+    "pages/template/list-news/list-news.kt": {
+      "class": "GenPagesTemplateListNewsListNews",
+      "md5": "74cb8e22bd9795c10b647a3b8c32132422228d85"
+    },
+    "pages/API/set-navigation-bar-color/set-navigation-bar-color.kt": {
+      "md5": "3f97db8950db507263d45514a9545fc7f85f3ddd",
+      "class": "GenPagesAPISetNavigationBarColorSetNavigationBarColor"
+    },
+    "pages/component/scroll-view/scroll-view-refresher-props.kt": {
+      "class": "GenPagesComponentScrollViewScrollViewRefresherProps",
+      "md5": "eb28851e7c647dac7ef9c2dc738dc6c472879846"
+    },
+    "pages/CSS/transform/transform-origin.kt": {
+      "class": "GenPagesCSSTransformTransformOrigin",
+      "md5": "da5e7ff8714e97d17a72f64cfc29116f756c6644"
+    },
+    "pages/API/get-current-pages/set-page-style-disable-pull-down-refresh.kt": {
+      "class": "GenPagesAPIGetCurrentPagesSetPageStyleDisablePullDownRefresh",
+      "md5": "507d87c97ef932f94bf57459752bcb6700ba6314"
+    },
+    "pages/CSS/background/background-color-check-box.kt": {
+      "md5": "7ee858d5dacb0e92dd377f4efbcca2b961426102",
+      "class": "GenPagesCSSBackgroundBackgroundColorCheckBox"
+    },
+    "pages/API/get-uni-verify-manager/full-webview-page.kt": {
+      "class": "GenPagesAPIGetUniVerifyManagerFullWebviewPage",
+      "md5": "b9efb239302602cc07ac34475ce26c3bb7256015"
+    },
+    "pages/API/request-payment/request-payment.kt": {
+      "md5": "67cbd8a23e4550d5729f71653861c013990b73f0",
+      "class": "GenPagesAPIRequestPaymentRequestPayment"
+    },
+    "pages/component/unicloud-db/unicloud-db/contacts/list.kt": {
+      "class": "GenPagesComponentUnicloudDbUnicloudDbContactsList",
+      "md5": "81fff3bf3be923be03965536f5b1d88aa1aeff17"
+    },
+    "pages/API/dialog-page/dialog-1-1.kt": {
+      "md5": "11af7804bc6428d229c51a22626fbbf8ba9ae5ee",
+      "class": "GenPagesAPIDialogPageDialog11"
+    },
+    "pages/template/swiper-list2/swiper-list2.kt": {
+      "md5": "3e684f5b5975002575cded1b4a887f056d033981",
+      "class": "GenPagesTemplateSwiperList2SwiperList2"
+    },
+    "pages/component/nested-scroll-header/nested-scroll-header.kt": {
+      "class": "GenPagesComponentNestedScrollHeaderNestedScrollHeader",
+      "md5": "a74d80291d49160d31bc0219143692c0e6808f03"
+    },
+    "pages/component/sticky-header/sticky-header.kt": {
+      "class": "GenPagesComponentStickyHeaderStickyHeader",
+      "md5": "3933f244ae11b7891f72324b902f89da031d3eaf"
+    },
+    "pages/API/preview-image/preview-image.kt": {
+      "md5": "2c2341815f4b7672082315e3f543a3be1dfe5917",
+      "class": "GenPagesAPIPreviewImagePreviewImage"
+    },
+    "pages/template/long-list/long-list-page.kt": {
+      "md5": "e7fd2f0c2064c6fef47d14012dc69193726ab1c7",
+      "class": "GenPagesTemplateLongListLongListPage"
+    },
+    "pages/CSS/border/border-bottom.kt": {
+      "md5": "b2e7516d8fa7ebced4cbab76ea5228be91f9524c",
+      "class": "GenPagesCSSBorderBorderBottom"
+    },
+    "pages/API/get-recorder-manager/get-recorder-manager.kt": {
+      "md5": "4af72c78edaf3967c5ad25c0046eecec48413b16",
+      "class": "GenPagesAPIGetRecorderManagerGetRecorderManager"
+    },
+    "pages/template/progress-100/progress-100.kt": {
+      "md5": "4b701430f110357d2c4d8cfb29253b6b2fedd64e",
+      "class": "GenPagesTemplateProgress100Progress100"
+    },
+    "pages/CSS/flex/align-items.kt": {
+      "class": "GenPagesCSSFlexAlignItems",
+      "md5": "9bdf77f9ea0b1100cf4460fdd3fd24d92aec7c41"
+    },
+    "pages/CSS/style-isolation/child.kt": {
+      "md5": "4dcef73b9aa9e3103409a1d4842f68f8ee4f2cc5",
+      "class": "GenPagesCSSStyleIsolationChild"
+    },
+    "pages/CSS/pointer-events/issue-20923.kt": {
+      "class": "GenPagesCSSPointerEventsIssue20923",
+      "md5": "06f90ed9e254e65023d15b640c193651ccd2fdc8"
+    },
+    "pages/API/get-device-info/get-device-info.kt": {
+      "md5": "d33d131220cd085d9c9ebfdfb2e8f4fa868c1e5a",
+      "class": "GenPagesAPIGetDeviceInfoGetDeviceInfo"
+    },
+    "pages/API/element-takesnapshot/child.kt": {
+      "class": "GenPagesAPIElementTakesnapshotChild",
+      "md5": "93c8593821c59d0551689dd27b0cc83388f036d4"
+    },
+    "pages/API/create-inner-audio-context/inner-audio-format.kt": {
+      "class": "GenPagesAPICreateInnerAudioContextInnerAudioFormat",
+      "md5": "52124ff5a243083596519ff71fe6c6ad9ea504e3"
+    },
+    "components/native-button-container/native-button-container.kt": {
+      "md5": "32b191dde3577d429878a8fb8eae76fd4094b663",
+      "class": "GenComponentsNativeButtonContainerNativeButtonContainer"
+    },
+    "pages/template/drop-card/card/card.kt": {
+      "class": "GenPagesTemplateDropCardCardCard",
+      "md5": "ee5c0dddb67c7e1352c6c3c320585d8bfd0e5c1e"
+    },
+    "pages/component/radio/radio.kt": {
+      "md5": "898b458fb32835628ffa3939d1ea4bdaffd0b237",
+      "class": "GenPagesComponentRadioRadio"
+    },
+    "pages/API/set-page-backgroundColorContent/set-page-backgroundColorContent.kt": {
+      "class": "GenPagesAPISetPageBackgroundColorContentSetPageBackgroundColorContent",
+      "md5": "82e1018aa749d7d5e75ba7bcd6caf698772c0b24"
+    },
+    "pages/API/exit/exit.kt": {
+      "class": "GenPagesAPIExitExit",
+      "md5": "89559e2fdcb94734aa03ae38a655c6020aeef6d4"
+    },
+    "pages/API/get-element-by-id/get-element-by-id.kt": {
+      "class": "GenPagesAPIGetElementByIdGetElementById",
+      "md5": "a0b4235f07fb001577bc656ca7008b96e76e8632"
+    },
+    "pages/CSS/style-isolation/style-isolation.kt": {
+      "md5": "585e14602fb06ed33859b42c69296162b24b6a63",
+      "class": "GenPagesCSSStyleIsolationStyleIsolation"
+    },
+    "pages/API/navigator/new-page/new-page-1.kt": {
+      "md5": "4e653768564f41d6b68c77f609d9173c706397e8",
+      "class": "GenPagesAPINavigatorNewPageNewPage1"
+    },
+    "pages/API/report/report.kt": {
+      "class": "GenPagesAPIReportReport",
+      "md5": "fafec5fb1eaf5d786ff4a8fb61f0bd9fa57f0270"
+    },
+    "pages/API/choose-video/choose-video.kt": {
+      "md5": "1bebada13029b8a02303c116e8aa336cc938ea7c",
+      "class": "GenPagesAPIChooseVideoChooseVideo"
+    },
+    "pages/CSS/margin/margin-right.kt": {
+      "md5": "d6a6a7f1f8e2b54b2768271446564380eb2c61b7",
+      "class": "GenPagesCSSMarginMarginRight"
+    },
+    "pages/component/input/input.kt": {
+      "class": "GenPagesComponentInputInput",
+      "md5": "6f5c58f5a593e829cd26ab2cf5e772dc1272f16b"
+    },
+    "pages/API/navigator/navigator.kt": {
+      "class": "GenPagesAPINavigatorNavigator",
+      "md5": "44330f66ec943159e149d50284f494fc96b20bcc"
+    },
+    "pages/component/scroll-view/scroll-view-props.kt": {
+      "class": "GenPagesComponentScrollViewScrollViewProps",
+      "md5": "2e83578ce70f4e59cb90a81268d4db99a44d1b23"
+    },
+    "pages/CSS/margin/margin-bottom.kt": {
+      "class": "GenPagesCSSMarginMarginBottom",
+      "md5": "061ff8cea6a2893d0b391fe15e35924d8083d49e"
+    },
+    "pages/CSS/text/letter-spacing.kt": {
+      "class": "GenPagesCSSTextLetterSpacing",
+      "md5": "3e3e703a45f55427261c94f5dedc33a502d8e989"
+    },
+    "pages/template/nav-transparent/nav-transparent.kt": {
+      "class": "GenPagesTemplateNavTransparentNavTransparent",
+      "md5": "4ed271e7aa0094ee53fa9e08f2c02ac0e5524eca"
+    },
+    "pages/API/create-selector-query/create-selector-query-onScroll.kt": {
+      "md5": "6723c3daec44a8b6abb7ed7b93cb967855e71c2f",
+      "class": "GenPagesAPICreateSelectorQueryCreateSelectorQueryOnScroll"
+    },
+    "pages/CSS/layout/bottom.kt": {
+      "class": "GenPagesCSSLayoutBottom",
+      "md5": "7d91dfe48c62c681db7cc529a5956edf49859725"
+    },
+    "pages/API/element-get-attribute/child.kt": {
+      "md5": "e523e97ad14880304f6025cbf9b17cca6fd5c45e",
+      "class": "GenPagesAPIElementGetAttributeChild"
+    },
+    "pages/API/load-font-face/load-font-face.kt": {
+      "class": "GenPagesAPILoadFontFaceLoadFontFace",
+      "md5": "067b10406e6f8838031d635f3544d954e4763892"
+    },
+    "pages/CSS/style-isolation/parent.kt": {
+      "class": "GenPagesCSSStyleIsolationParent",
+      "md5": "2dae9ada37c13111fe4a3459a396350fb72558d5"
+    },
+    "pages/CSS/text/font-family.kt": {
+      "md5": "ed11413f91dc380b46e58562a2e6cda57c8e5bd5",
+      "class": "GenPagesCSSTextFontFamily"
+    },
+    "pages/CSS/border/border-color.kt": {
+      "md5": "5144466724183eeefd5bd34462b2786a115020e9",
+      "class": "GenPagesCSSBorderBorderColor"
+    },
+    "pages/template/long-list2/long-list2.kt": {
+      "md5": "6444d0831729fbcefd437b4306e1a26b6a34a367",
+      "class": "GenPagesTemplateLongList2LongList2"
+    },
+    "pages/API/open-app-authorize-setting/open-app-authorize-setting.kt": {
+      "md5": "3d6f28ad7a69df4a6f95fcb67e6de46d230db562",
+      "class": "GenPagesAPIOpenAppAuthorizeSettingOpenAppAuthorizeSetting"
+    },
+    "pages/template/schema/schema.kt": {
+      "class": "GenPagesTemplateSchemaSchema",
+      "md5": "66010539510851b1b28ae0d73feda3f0f090133f"
+    },
+    "pages/template/issue-26523/issue-26523.kt": {
+      "class": "GenPagesTemplateIssue26523Issue26523",
+      "md5": "017a37e7c8de48a4a184e9a77a22a864834932be"
+    },
+    "pages/CSS/transition/transition.kt": {
+      "md5": "b5be1d7e2a50279e1e8e25fbd2de026fb259a1e6",
+      "class": "GenPagesCSSTransitionTransition"
+    },
+    "pages/API/create-selector-query/create-selector-query.kt": {
+      "md5": "49e0c4755828fe0699804366e7ccf7a0cdf326fe",
+      "class": "GenPagesAPICreateSelectorQueryCreateSelectorQuery"
+    },
+    "pages/CSS/layout/right.kt": {
+      "class": "GenPagesCSSLayoutRight",
+      "md5": "10279f0604a371da03b4a28513a03707ca3ca6f5"
+    },
+    "index.kt": {
+      "md5": "2278a164053dafb9e4e396018d9ca227756b4088",
+      "class": ""
+    },
+    "pages/API/unicloud/unicloud/database.kt": {
+      "md5": "90c76074adb7e5917e47f97f2eeb55f4b75ce048",
+      "class": "GenPagesAPIUnicloudUnicloudDatabase"
+    },
+    "pages/CSS/margin/margin-top.kt": {
+      "md5": "4273ec63a76b4f384efd124f9409eb18d9bb21d9",
+      "class": "GenPagesCSSMarginMarginTop"
+    },
+    "pages/CSS/pointer-events/pointer-events.kt": {
+      "md5": "e422b6c4a2a9a129b067c4c09e4dbae2accb8418",
+      "class": "GenPagesCSSPointerEventsPointerEvents"
+    },
+    "pages/CSS/transition/transition-timing-function.kt": {
+      "class": "GenPagesCSSTransitionTransitionTimingFunction",
+      "md5": "ff8b0a567e8423fc3f7e5e731ea312b9b03b5c19"
+    },
+    "pages/API/dialog-page/dialog-2.kt": {
+      "class": "GenPagesAPIDialogPageDialog2",
+      "md5": "e429a13b29f42ed769a63312a334a6d05d89ce3e"
+    },
+    "uni_modules/uni-pay-x/pages/pay-desk/pay-desk.kt": {
+      "md5": "8e22c83949daad21e6821b91052786dcc6631415",
+      "class": "GenUniModulesUniPayXPagesPayDeskPayDesk"
+    },
+    "pages/CSS/layout/z-index.kt": {
+      "md5": "e948df057e7300692a8d14cfd6c093f5a1de5c09",
+      "class": "GenPagesCSSLayoutZIndex"
+    },
+    "pages/component/global-events/touch-events-bubbles.kt": {
+      "md5": "8966c7d372a9d10c46fc97e44e1dc0ac74d74ebd",
+      "class": "GenPagesComponentGlobalEventsTouchEventsBubbles"
+    },
+    "pages/API/share-with-system/share-with-system.kt": {
+      "class": "GenPagesAPIShareWithSystemShareWithSystem",
+      "md5": "4ec538df05fd35fd69ac0b7410aa91e989f86fa0"
+    },
+    "pages/template/loading-100/loading-100.kt": {
+      "class": "GenPagesTemplateLoading100Loading100",
+      "md5": "a8584bb3cfe933860450c37217e5142d0c97eb58"
+    },
+    "pages/CSS/flex/flex-wrap.kt": {
+      "md5": "108845dac4d7954a93ec6de6f115d91dcef0f864",
+      "class": "GenPagesCSSFlexFlexWrap"
+    },
+    "pages/API/animation-frame/animation-frame.kt": {
+      "md5": "3488c5a0b281e2ab739d48788ff2db1ec79f6cf0",
+      "class": "GenPagesAPIAnimationFrameAnimationFrame"
+    },
+    "pages/API/set-navigation-bar-title/set-navigation-bar-title.kt": {
+      "md5": "4079097f7da2a50cc6d1afe7fa2cb41de295f826",
+      "class": "GenPagesAPISetNavigationBarTitleSetNavigationBarTitle"
+    },
+    "pages/API/create-interstitial-ad/create-interstitial-ad.kt": {
+      "class": "GenPagesAPICreateInterstitialAdCreateInterstitialAd",
+      "md5": "692e15cc3b6a1074be06eb6b59121d3158017852"
+    },
+    "pages/component/button/privacy.kt": {
+      "class": "GenPagesComponentButtonPrivacy",
+      "md5": "60fe1a0689e02f359427c4abb3fa19f28aed17b7"
+    },
+    "pages/template/slider-100/slider-100.kt": {
+      "md5": "afe5301fb3793df4405fe45ce989612a95899f8d",
+      "class": "GenPagesTemplateSlider100Slider100"
+    },
+    "pages/API/element-takesnapshot/element-takesnapshot.kt": {
+      "md5": "9efee97c3c51c99f785058e849838f7f5e039c94",
+      "class": "GenPagesAPIElementTakesnapshotElementTakesnapshot"
+    },
+    "pages/API/dialog-page/dialog-1.kt": {
+      "class": "GenPagesAPIDialogPageDialog1",
+      "md5": "efc52a8b7e1e938e3cb5b676147cabaa87d702a7"
+    },
+    "pages/component/list-view/list-view-multiplex-video.kt": {
+      "md5": "2fb17d1ed03aa3a7d3dc6dc8d275551afb8996e0",
+      "class": "GenPagesComponentListViewListViewMultiplexVideo"
+    },
+    "pages/API/capture-screen/capture-screen.kt": {
+      "md5": "d032f6349051da93af6911c01ced24a21d535e55",
+      "class": "GenPagesAPICaptureScreenCaptureScreen"
+    },
+    "pages/CSS/layout/height.kt": {
+      "md5": "5565b534a8134f4cf26e9cd1ccd533745c868a58",
+      "class": "GenPagesCSSLayoutHeight"
+    },
+    "pages/CSS/flex/flex.kt": {
+      "md5": "8ff15adfe0fcf23650292f7b327c5ab247d54ba7",
+      "class": "GenPagesCSSFlexFlex"
+    },
+    "pages/component/list-view/list-view-children-in-slot.kt": {
+      "class": "GenPagesComponentListViewListViewChildrenInSlot",
+      "md5": "990731a5cb3c00baed8464bbe8e96106cdac5ad5"
+    },
+    "pages/API/get-element-by-id/get-element-by-id-get-bounding-client-rect.kt": {
+      "class": "GenPagesAPIGetElementByIdGetElementByIdGetBoundingClientRect",
+      "md5": "eb7ec4854341883061c7aa76cc6ac61bc700fcdc"
+    }
+  }
+}

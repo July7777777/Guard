@@ -1,0 +1,1 @@
+{"version":3,"sources":["pages/CSS/style-isolation/level.uvue"],"sourcesContent":["<template>\n\t<levelChild></levelChild>\n</template>\n\n<script setup>\n\t\timport levelChild from './level-child.uvue'\n</script>\n\n<style>\n\n</style>\n"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;;;;uBACC,IAAyB"}
