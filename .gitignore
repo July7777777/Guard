@@ -1,0 +1,7 @@
+# 忽略 unpackage 文件夹
+unpackage/
+
+# 可选：忽略其他常见构建产物
+node_modules/
+.DS_Store
+*.log
